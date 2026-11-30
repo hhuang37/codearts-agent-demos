@@ -2,13 +2,13 @@
 
 > 语言：**中文** ｜ [English](report.md)
 
-由 `.github/scripts/collect_traffic.py` 于 2026-11-29 自动生成——请勿手改。原始数据：[history.json](history.json)。
+由 `.github/scripts/collect_traffic.py` 于 2026-11-30 自动生成——请勿手改。原始数据：[history.json](history.json)。
 
 ## 近 14 天汇总
 
 | 浏览 | 浏览访客 | 克隆 | 独立克隆者 | 视频下载 |
 | ---: | ---: | ---: | ---: | ---: |
-| 145 | 38 | 112 | 54 | 101 |
+| 146 | 39 | 110 | 54 | 102 |
 
 ![每日浏览与克隆](chart.svg)
 
@@ -16,6 +16,7 @@
 
 | 日期（UTC） | 浏览 | 浏览访客 | 克隆 | 独立克隆者 | 视频下载* |
 | ---: | ---: | ---: | ---: | ---: | --- |
+| 2026-11-28 | 1 | 1 | 2 | 2 | 101 |
 | 2026-11-27 | 2 | 2 | 17 | 10 | 101 |
 | 2026-11-26 | 34 | 12 | 17 | 11 | 101 |
 | 2026-11-25 | 18 | 6 | 4 | 3 | 90 |
@@ -75,19 +76,18 @@
 | 2026-10-02 | 45 | 5 | 21 | 13 | – |
 | 2026-10-01 | 81 | 2 | 59 | 34 | – |
 | 2026-09-30 | 75 | 3 | 12 | 8 | 27 |
-| 2026-09-29 | 41 | 5 | 30 | 18 | – |
 
 \* 视频下载为当日快照的累计值；– 表示当日无快照。
 
 ## 热门文件夹与页面
 
-由 GitHub Top10 页面快照（2026-11-29，近 14 天聚合）归并而来，文件夹合计为下限。
+由 GitHub Top10 页面快照（2026-11-30，近 14 天聚合）归并而来，文件夹合计为下限。
 
 ![各文件夹浏览量](folders.svg)
 
 | 文件夹 | 浏览 | 访客 |
 | --- | ---: | ---: |
-| （仓库根目录） | 78 | 45 |
+| （仓库根目录） | 79 | 46 |
 | codebase | 14 | 12 |
 | sdd | 7 | 4 |
 | customagent | 6 | 4 |
@@ -99,7 +99,7 @@
 | --- | ---: | ---: |
 | `/` | 45 | 26 |
 | `/tree/main` | 15 | 9 |
-| `/blob/main/README.zh-CN.md` | 14 | 7 |
+| `/blob/main/README.zh-CN.md` | 15 | 8 |
 | `/blob/main/sdd/sdd_readme.en.md` | 7 | 4 |
 | `/blob/main/customagent/docs/deep-research-custom-agent-demo.md` | 6 | 4 |
 | `/blob/main/codebase/codebase_readme.md` | 5 | 5 |
@@ -110,13 +110,13 @@
 
 ## Release 下载量
 
-截至 2026-11-29 各资产的累计下载次数。
+截至 2026-11-30 各资产的累计下载次数。
 
 ![各 release 资产下载量](downloads.svg)
 
 | Tag | 资产 | 下载次数 |
 | --- | --- | ---: |
-| v0.1.0 | `codebases_demo.mp4` | 31 |
+| v0.1.0 | `codebases_demo.mp4` | 32 |
 | v0.3.0 | `agentteams-demo.mp4` | 17 |
 | v0.4.0 | `customagent-demo.mp4` | 16 |
 | v0.7.0 | `frontend-demo.mp4` | 12 |
@@ -124,5 +124,5 @@
 | v0.6.0 | `huaweiskill_demo.mp4` | 7 |
 | v0.5.0 | `cli_serve_demo.mp4` | 6 |
 
-**Total: 101**
+**Total: 102**
 
