@@ -2,13 +2,13 @@
 
 > 语言：**中文** ｜ [English](report.md)
 
-由 `.github/scripts/collect_traffic.py` 于 2026-12-01 自动生成——请勿手改。原始数据：[history.json](history.json)。
+由 `.github/scripts/collect_traffic.py` 于 2026-12-02 自动生成——请勿手改。原始数据：[history.json](history.json)。
 
 ## 近 14 天汇总
 
 | 浏览 | 浏览访客 | 克隆 | 独立克隆者 | 视频下载 |
 | ---: | ---: | ---: | ---: | ---: |
-| 136 | 40 | 129 | 63 | 103 |
+| 136 | 42 | 116 | 57 | 103 |
 
 ![每日浏览与克隆](chart.svg)
 
@@ -16,6 +16,7 @@
 
 | 日期（UTC） | 浏览 | 浏览访客 | 克隆 | 独立克隆者 | 视频下载* |
 | ---: | ---: | ---: | ---: | ---: | --- |
+| 2026-12-01 | 10 | 6 | 4 | 4 | 103 |
 | 2026-11-30 | 8 | 5 | 29 | 16 | 102 |
 | 2026-11-29 | 3 | 2 | 1 | 1 | 101 |
 | 2026-11-28 | 1 | 1 | 2 | 2 | 101 |
@@ -75,42 +76,40 @@
 | 2026-10-05 | 6 | 1 | 4 | 2 | – |
 | 2026-10-04 | 2 | 2 | 0 | 0 | – |
 | 2026-10-03 | 0 | 0 | 5 | 5 | – |
-| 2026-10-02 | 45 | 5 | 21 | 13 | – |
 
 \* 视频下载为当日快照的累计值；– 表示当日无快照。
 
 ## 热门文件夹与页面
 
-由 GitHub Top10 页面快照（2026-12-01，近 14 天聚合）归并而来，文件夹合计为下限。
+由 GitHub Top10 页面快照（2026-12-02，近 14 天聚合）归并而来，文件夹合计为下限。
 
 ![各文件夹浏览量](folders.svg)
 
 | 文件夹 | 浏览 | 访客 |
 | --- | ---: | ---: |
-| （仓库根目录） | 74 | 47 |
-| codebase | 10 | 9 |
+| （仓库根目录） | 73 | 47 |
+| sdd | 11 | 7 |
+| codebase | 9 | 8 |
 | customagent | 9 | 7 |
-| sdd | 7 | 4 |
-| agentteam | 3 | 3 |
 
 ### 热门页面 Top10
 
 | 路径 | 浏览 | 访客 |
 | --- | ---: | ---: |
-| `/` | 44 | 26 |
-| `/blob/main/README.zh-CN.md` | 13 | 8 |
-| `/tree/main` | 12 | 9 |
+| `/` | 47 | 27 |
+| `/blob/main/README.zh-CN.md` | 14 | 10 |
+| `/tree/main` | 9 | 7 |
 | `/blob/main/sdd/sdd_readme.en.md` | 7 | 4 |
-| `/blob/main/codebase/codebase_readme.md` | 6 | 6 |
-| `/blob/main/README.md` | 5 | 4 |
+| `/blob/main/codebase/codebase_readme.md` | 5 | 5 |
 | `/blob/main/customagent/docs/deep-research-custom-agent-demo.md` | 5 | 4 |
+| `/blob/main/sdd/sdd_readme.zh-CN.md` | 4 | 3 |
 | `/tree/main/codebase` | 4 | 3 |
 | `/tree/main/customagent/docs` | 4 | 3 |
-| `/blob/main/agentteam/agentteam_readme.zh-CN.md` | 3 | 3 |
+| `/blob/main/README.md` | 3 | 3 |
 
 ## Release 下载量
 
-截至 2026-12-01 各资产的累计下载次数。
+截至 2026-12-02 各资产的累计下载次数。
 
 ![各 release 资产下载量](downloads.svg)
 
