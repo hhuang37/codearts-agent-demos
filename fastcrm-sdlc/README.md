@@ -204,7 +204,12 @@ In **Service Settings → Create Service**, create a **LoadBalancer** Service an
 ### 4.3 Configure public access and verify the web app
 
 1. Open the workload details and go to **Access Mode**. In the **LoadBalancer** Service row, click the ELB link.
+
+   ![ELB link in the LoadBalancer row on the workload Access Mode page](./images/13a-elb-service-link.png)
+
 2. In the **IPv4 EIP** section of the ELB **Summary** page, click **Bind** and bind a public EIP in the same region.
+
+   ![Bind entry in the IPv4 EIP section of the ELB Summary page](./images/13b-elb-bind.png)
 
    ![ELB Summary page showing a bound public IPv4 EIP](./images/13-elb-eip.png)
 

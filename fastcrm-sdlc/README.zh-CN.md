@@ -204,7 +204,12 @@ swr.ap-southeast-3.myhuaweicloud.com/hhuang37/fastcrm-base:v1.1
 ### 4.3 配置公网入口并验证 Web
 
 1. 打开工作负载详情的 **访问方式（Access Mode）**，从 **LoadBalancer** 类型的 Service 行点击 ELB 链接。
+
 2. 在 ELB **概要（Summary）** 的 IPv4 EIP 区域点击 **Bind**，绑定同区域的公网 EIP。
+
+   ![工作负载 Access Mode 中 LoadBalancer 行的 ELB 链接](./images/13a-elb-service-link.png)
+
+   ![ELB 概要页 IPv4 EIP 区域的 Bind 入口](./images/13b-elb-bind.png)
 
    ![ELB 概要页显示已绑定 IPv4 公网 EIP](./images/13-elb-eip.png)
 

@@ -23,3 +23,5 @@ CodeArts Agent 各特性的实操 demo 合集：分步图文指南 + 录屏。
 ## 说明
 
 本仓内容为个人实践记录，非华为云官方文档；转载请注明出处。
+
+本仓文档遵守 [CONSTITUTION.md](CONSTITUTION.md)：源文档中的每一张截图在各语言版本中一律保留，推送前用 [`scripts/check-doc-images.ps1`](scripts/check-doc-images.ps1) 校验。

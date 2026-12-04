@@ -21,3 +21,5 @@ Hands-on demos of CodeArts Agent features — step-by-step guides and screen rec
 ## Notes
 
 This repository is a personal practice log, not official Huawei Cloud documentation. Please credit the source when reposting.
+
+Documents in this repository follow [CONSTITUTION.md](CONSTITUTION.md): every screenshot in a source document is kept in all translations, and pushed docs are checked with [`scripts/check-doc-images.ps1`](scripts/check-doc-images.ps1).
