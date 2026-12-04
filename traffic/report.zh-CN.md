@@ -2,13 +2,13 @@
 
 > 语言：**中文** ｜ [English](report.md)
 
-由 `.github/scripts/collect_traffic.py` 于 2026-12-03 自动生成——请勿手改。原始数据：[history.json](history.json)。
+由 `.github/scripts/collect_traffic.py` 于 2026-12-04 自动生成——请勿手改。原始数据：[history.json](history.json)。
 
 ## 近 14 天汇总
 
 | 浏览 | 浏览访客 | 克隆 | 独立克隆者 | 视频下载 |
 | ---: | ---: | ---: | ---: | ---: |
-| 143 | 47 | 151 | 76 | 109 |
+| 177 | 54 | 139 | 73 | 109 |
 
 ![每日浏览与克隆](chart.svg)
 
@@ -16,6 +16,7 @@
 
 | 日期（UTC） | 浏览 | 浏览访客 | 克隆 | 独立克隆者 | 视频下载* |
 | ---: | ---: | ---: | ---: | ---: | --- |
+| 2026-12-03 | 46 | 14 | 6 | 6 | 109 |
 | 2026-12-02 | 22 | 9 | 36 | 21 | 103 |
 | 2026-12-01 | 10 | 6 | 4 | 4 | 103 |
 | 2026-11-30 | 8 | 5 | 29 | 16 | 102 |
@@ -75,41 +76,41 @@
 | 2026-10-07 | 5 | 2 | 5 | 4 | 33 |
 | 2026-10-06 | 45 | 3 | 32 | 18 | 33 |
 | 2026-10-05 | 6 | 1 | 4 | 2 | – |
-| 2026-10-04 | 2 | 2 | 0 | 0 | – |
 
 \* 视频下载为当日快照的累计值；– 表示当日无快照。
 
 ## 热门文件夹与页面
 
-由 GitHub Top10 页面快照（2026-12-03，近 14 天聚合）归并而来，文件夹合计为下限。
+由 GitHub Top10 页面快照（2026-12-04，近 14 天聚合）归并而来，文件夹合计为下限。
 
 ![各文件夹浏览量](folders.svg)
 
 | 文件夹 | 浏览 | 访客 |
 | --- | ---: | ---: |
-| （仓库根目录） | 79 | 53 |
-| customagent | 14 | 10 |
-| sdd | 11 | 7 |
-| codebase | 3 | 2 |
+| （仓库根目录） | 86 | 57 |
+| customagent | 16 | 9 |
+| sdd | 12 | 8 |
+| fastcrm-sdlc | 8 | 3 |
+| codebase | 4 | 3 |
 
 ### 热门页面 Top10
 
 | 路径 | 浏览 | 访客 |
 | --- | ---: | ---: |
-| `/` | 50 | 30 |
-| `/blob/main/README.zh-CN.md` | 16 | 13 |
-| `/tree/main` | 10 | 7 |
-| `/blob/main/sdd/sdd_readme.en.md` | 7 | 4 |
+| `/` | 53 | 32 |
+| `/blob/main/README.zh-CN.md` | 17 | 15 |
+| `/tree/main` | 16 | 10 |
+| `/blob/main/sdd/sdd_readme.en.md` | 8 | 5 |
+| `/blob/main/fastcrm-sdlc/README.zh-CN.md` | 8 | 3 |
 | `/blob/main/customagent/docs/deep-research-custom-agent-demo.md` | 6 | 4 |
-| `/blob/main/customagent/docs/deep-research-custom-agent-demo.zh-CN.md` | 4 | 3 |
+| `/blob/main/customagent/docs/deep-research-custom-agent-demo.zh-CN.md` | 6 | 2 |
 | `/blob/main/sdd/sdd_readme.zh-CN.md` | 4 | 3 |
+| `/tree/main/codebase` | 4 | 3 |
 | `/tree/main/customagent/docs` | 4 | 3 |
-| `/blob/main/README.md` | 3 | 3 |
-| `/tree/main/codebase` | 3 | 2 |
 
 ## Release 下载量
 
-截至 2026-12-03 各资产的累计下载次数。
+截至 2026-12-04 各资产的累计下载次数。
 
 ![各 release 资产下载量](downloads.svg)
 
