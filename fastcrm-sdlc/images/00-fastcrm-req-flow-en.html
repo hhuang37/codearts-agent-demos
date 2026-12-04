@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en" data-zcode-design>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>FastCRM requirement-to-development architecture</title>
+  <style>
+    :root {
+      --page: #edf2f8;
+      --paper: #fcfdff;
+      --caption-ink: #28578e;
+      --canvas-width: 1440px;
+      --readable-width: 1120px;
+      --font: "Segoe UI", system-ui, -apple-system, sans-serif;
+    }
+    body { margin: 0; background: var(--page); }
+    main { max-width: var(--canvas-width); margin: 0 auto; background: var(--paper); }
+    svg { display: block; width: 100%; height: auto; }
+    .scroll-hint { display: none; margin: 0; padding: 10px 16px; color: var(--caption-ink); font: 14px/1.5 var(--font); }
+    @media (max-width: 1119px) {
+      main { overflow-x: auto; }
+      svg { min-width: var(--readable-width); }
+      .scroll-hint { display: block; }
+    }
+    @media print {
+      body, main { background: white; }
+      main { break-inside: avoid; overflow: visible; }
+      svg { min-width: 0; }
+      .scroll-hint { display: none; }
+    }
+  </style>
+</head>
+<body>
+<p class="scroll-hint">Scroll horizontally to see the full architecture diagram</p>
+<main aria-label="FastCRM architecture diagram">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 730" width="1440" height="730" role="img" aria-labelledby="diagram-title diagram-desc">
+      <title id="diagram-title">FastCRM requirement-to-development architecture</title>
+      <desc id="diagram-desc">Three sessions in CodeArts Agent IDE. The product manager creates an Epic, a Feature, and a Story from a dark/light theme request. The SE uses the Story ID to read the acceptance criteria and turns a technical breakdown into a child Task under the Story. The developer uses the Task ID to read the Task and its parent Story, implements and verifies locally, and opens a merge request in CodeArts Repo that references the Task. After human review and merge, the existing pipeline runs.</desc>
+      <style>
+        svg {
+          --paper: #fcfdff;
+          --ink: #142842;
+          --muted: #506780;
+          --accent: #28578e;
+          --line: #b1c4da;
+          --cloud: #f1f6fc;
+          --step: #f7fbff;
+          --focus: #b43e4b;
+          --focus-bg: #fff8f8;
+          --font: "Segoe UI", system-ui, -apple-system, sans-serif;
+          font-family: var(--font);
+        }
+        text { fill: var(--ink); font-weight: 500; }
+        .heading { font-size: 42px; font-weight: 700; letter-spacing: -.015em; }
+        .role { font-size: 30px; font-weight: 700; }
+        .service { font-size: 26px; font-weight: 700; }
+        .action { font-size: 23px; font-weight: 700; }
+        .detail { font-size: 20px; fill: var(--muted); }
+        .key { font-size: 20px; font-weight: 700; fill: var(--accent); }
+        .label { font-size: 18px; fill: var(--muted); }
+        .handoff { font-size: 18px; font-weight: 700; fill: var(--accent); }
+        .caption { font-size: 18px; font-weight: 700; fill: var(--focus); }
+        .ide { fill: var(--focus-bg); stroke: var(--focus); stroke-width: 2; }
+        .role-card, .item { fill: var(--paper); stroke: var(--line); stroke-width: 1.4; }
+        .se-card, .task { fill: var(--step); stroke: var(--accent); stroke-width: 1.5; }
+        .cloud { fill: var(--cloud); stroke: var(--line); stroke-width: 1.4; }
+        .icon-bg { fill: var(--cloud); }
+        .icon { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+        .arrival { fill: var(--accent); }
+        .wire { fill: none; stroke: var(--accent); stroke-width: 2.5; marker-end: url(#arrow); }
+        .wire-two-way { marker-start: url(#arrow); }
+        .association { stroke-dasharray: 5 4; }
+        .connection { stroke: var(--line); stroke-width: 1.4; }
+      </style>
+      <defs>
+        <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+          <path class="arrival" d="M0 0 10 5 0 10Z"/>
+        </marker>
+      </defs>
+      <rect width="1440" height="730" fill="var(--paper)"/>
+      <text x="42" y="40" class="caption">FastCRM delivery and runtime architecture · IDE expanded</text>
+      <text x="42" y="94" class="heading">How the theme toggle request reaches the developer</text>
+
+      <rect x="42" y="125" width="1356" height="342" rx="17" class="ide"/>
+      <g class="icon" transform="translate(67 148)" aria-hidden="true">
+        <rect width="27" height="18" rx="2"/>
+        <path d="M13.5 18v6m-6.5 0h13"/>
+      </g>
+      <text x="108" y="171" class="service">CodeArts Agent IDE</text>
+      <text x="1373" y="169" text-anchor="end" class="label">Same IDE · three separate sessions</text>
+
+      <g id="product-manager">
+        <rect x="66" y="202" width="342" height="231" rx="13" class="role-card"/>
+        <rect x="88" y="224" width="47" height="47" rx="11" class="icon-bg"/>
+        <g class="icon" transform="translate(98 236)" aria-hidden="true">
+          <path d="M3 0h21a3 3 0 0 1 3 3v13a3 3 0 0 1-3 3h-9l-6 5v-5H3a3 3 0 0 1-3-3V3a3 3 0 0 1 3-3Z"/>
+          <path d="M6 7h15M6 12h10"/>
+        </g>
+        <text x="151" y="259" class="role">Product manager</text>
+        <path d="M88 288h298" class="connection"/>
+        <text x="88" y="326" class="action">State the theme request</text>
+        <text x="88" y="363" class="detail">Confirm scope and criteria</text>
+        <text x="88" y="398" class="detail">Create Epic → Feature → Story</text>
+      </g>
+
+      <g id="systems-engineer">
+        <rect x="549" y="202" width="342" height="231" rx="13" class="se-card"/>
+        <rect x="571" y="224" width="47" height="47" rx="11" class="icon-bg"/>
+        <g class="icon" transform="translate(580 234)" aria-hidden="true">
+          <rect x="9" width="11" height="8" rx="2"/>
+          <path d="M14.5 8v5m-10 4v-4h20v4"/>
+          <rect x="0" y="17" width="9" height="8" rx="2"/>
+          <rect x="20" y="17" width="9" height="8" rx="2"/>
+        </g>
+        <text x="634" y="259" class="role">SE</text>
+        <path d="M571 288h298" class="connection"/>
+        <text x="571" y="326" class="action">Split the Story into a Task</text>
+        <text x="571" y="363" class="detail">Read the Story, scope, and steps</text>
+        <text x="571" y="398" class="detail">Confirm criteria and create Task</text>
+      </g>
+
+      <g id="developer">
+        <rect x="1032" y="202" width="342" height="231" rx="13" class="role-card"/>
+        <rect x="1054" y="224" width="47" height="47" rx="11" class="icon-bg"/>
+        <g class="icon" transform="translate(1063 237)" aria-hidden="true">
+          <path d="m7 4-6 6 6 6m16-12 6 6-6 6m-6-15-4 18"/>
+        </g>
+        <text x="1117" y="259" class="role">Developer</text>
+        <path d="M1054 288h298" class="connection"/>
+        <text x="1054" y="326" class="action">Build from Task and Story</text>
+        <text x="1054" y="363" class="detail">Read Task and acceptance criteria</text>
+        <text x="1054" y="398" class="detail">Branch · verify locally · open MR</text>
+      </g>
+
+      <g text-anchor="middle">
+        <text x="478.5" y="292" class="handoff">Story ID</text>
+        <path d="M422 312h112" class="wire"/>
+        <text x="478.5" y="345" class="label">#3753223</text>
+        <text x="961.5" y="292" class="handoff">Task ID</text>
+        <path d="M905 312h112" class="wire"/>
+        <text x="961.5" y="345" class="label">Returned ID</text>
+      </g>
+
+      <path d="M237 433v104" class="wire"/>
+      <text x="251" y="509" class="handoff">Creates work items</text>
+      <path d="M720 438v99" class="wire wire-two-way"/>
+      <text x="734" y="509" class="handoff">Reads Story / files Task</text>
+      <path d="M1203 433v104" class="wire"/>
+      <text x="1217" y="509" class="handoff">Push branch / open MR</text>
+
+      <rect x="42" y="539" width="893" height="149" rx="15" class="cloud"/>
+      <text x="65" y="579" class="service">CodeArts Req</text>
+      <text x="913" y="578" text-anchor="end" class="label">fastcrm-base · Scrum</text>
+      <g>
+        <rect x="65" y="597" width="185" height="72" rx="9" class="item"/>
+        <text x="80" y="625" class="key">Epic</text>
+        <text x="80" y="651" class="detail">#3753221</text>
+        <path d="M255 634h25" class="wire"/>
+        <rect x="285" y="597" width="185" height="72" rx="9" class="item"/>
+        <text x="300" y="625" class="key">Feature</text>
+        <text x="300" y="651" class="detail">#3753222</text>
+        <path d="M475 634h25" class="wire"/>
+        <rect x="505" y="597" width="185" height="72" rx="9" class="item"/>
+        <text x="520" y="625" class="key">Story</text>
+        <text x="520" y="651" class="detail">#3753223</text>
+        <path d="M695 634h25" class="wire"/>
+        <rect x="725" y="597" width="187" height="72" rx="9" class="task"/>
+        <text x="740" y="625" class="key">Task</text>
+        <text x="740" y="651" class="detail">Tech breakdown</text>
+      </g>
+
+      <text x="992" y="612" text-anchor="middle" class="handoff">Linked Task</text>
+      <path d="M1038 634h-93" class="wire association"/>
+      <rect x="1050" y="539" width="348" height="149" rx="15" class="cloud"/>
+      <text x="1073" y="579" class="service">CodeArts Repo</text>
+      <text x="1073" y="616" class="detail">fastcrm-base · main</text>
+      <text x="1073" y="652" class="detail">Review, merge, then run Pipeline</text>
+    </svg>
+
+</main>
+</body>
+</html>

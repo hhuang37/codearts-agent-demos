@@ -15,7 +15,7 @@
 1. 安装 **CodeArts Agent IDE**，准备 Git 和 Python。本地启动命令以 Windows PowerShell 为例，构建镜像使用 Python 3.12。
 2. 登录华为云国际站，在**亚太-新加坡**开通 CodeArts 套餐。演示使用 **CodeArts Combo → CodeArts Basic**，共 **5 个席位**。在 **CodeArts → Resources** 确认资源状态为 **Normal**，点击 **Go to Workspace** 进入工作区。
 
-![CodeArts 资源页中的 Basic 套餐和 5 个席位](./images/01-codearts-resource.png)
+   ![CodeArts 资源页中的 Basic 套餐和 5 个席位](./images/01-codearts-resource.png)
 
 ### 1.2 安装 CodeArts DevOps 工具链和 KooCLI
 
@@ -24,10 +24,10 @@ CodeArts DevOps 资源包包含 CodeArts 专用的 Agent、Skill 和 **KooCLI（
 1. 在 CodeArts Agent IDE 中打开一个空工作区。按国际站指南的 **Preparations** 下载并解压 CodeArts DevOps 资源包，在解压目录运行 `install.bat`。走中文版的 IDE 安装流程时，按「准备工作」先安装 `codearts-devops-install` Skill，再发送提示词 `安装CodeArts DevOps插件`。[国际站安装指南](https://support.huaweicloud.com/intl/en-us/bestpractice-codeartsagent/codeartsagent_bp_0053.html) · [中文版安装指南](https://support.huaweicloud.com/bestpractice-codeartsagent/codeartsagent_bp_0053.html)
 2. 安装完成后重开 IDE。在 PowerShell 中执行以下命令，确认安装包中的 `hcloud.exe` 能返回版本号。后续命令在同一个终端运行。
 
-```powershell
-$hcloudPath = Join-Path $env:USERPROFILE '.codeartsdoer\clis\hcloud.exe'
-& $hcloudPath version
-```
+   ```powershell
+   $hcloudPath = Join-Path $env:USERPROFILE '.codeartsdoer\clis\hcloud.exe'
+   & $hcloudPath version
+   ```
 
 ### 1.3 初始化云端认证并验证连接
 
@@ -205,9 +205,10 @@ swr.ap-southeast-3.myhuaweicloud.com/hhuang37/fastcrm-base:v1.1
 
 1. 打开工作负载详情的 **访问方式（Access Mode）**，从 **LoadBalancer** 类型的 Service 行点击 ELB 链接。
 2. 在 ELB **概要（Summary）** 的 IPv4 EIP 区域点击 **Bind**，绑定同区域的公网 EIP。
-3. 在浏览器打开 `http://<ELB 公网 EIP>:5006/login`，登录后检查 Sales Dashboard 能否正常加载。这一步验证从浏览器经 ELB 到 FastCRM 的访问路径。
 
-![ELB 概要页显示已绑定 IPv4 公网 EIP](./images/13-elb-eip.png)
+   ![ELB 概要页显示已绑定 IPv4 公网 EIP](./images/13-elb-eip.png)
+
+3. 在浏览器打开 `http://<ELB 公网 EIP>:5006/login`，登录后检查 Sales Dashboard 能否正常加载。这一步验证从浏览器经 ELB 到 FastCRM 的访问路径。
 
 ### 4.4 配置 Pod 公网出口并验证 AI Assistant
 
@@ -217,7 +218,7 @@ AI Assistant 调用模型时，请求从 FastCRM 的 Pod 经公网 NAT 网关发
 2. 打开**网络 → NAT 网关 → 公网 NAT 网关 → 购买公网 NAT 网关**。区域选**亚太-新加坡**，VPC 及子网与 CCE 对应，规格选 **Small**。演示网关名为 `hhuang37`。
 3. 网关就绪后打开 **SNAT Rules → Add SNAT Rule**，场景选 **VPC**，源范围选择 CCE 节点所在子网，给规则选择出网用的 EIP。确认网关及规则状态为 **Normal**。[CCE 容器访问公网](https://support.huaweicloud.com/usermanual-cce/cce_10_0400.html)
 
-![公网 NAT 的 SNAT 规则覆盖 CCE 节点子网](./images/14-nat-snat.png)
+   ![公网 NAT 的 SNAT 规则覆盖 CCE 节点子网](./images/14-nat-snat.png)
 
 使用 HTTPS 或私有入口登录 FastCRM 并打开 `/byok`。**Provider** 选 **OpenAI**，**Model** 填 `glm-5.3`，录入与 `OPENAI_BASE_URL` 对应的 Z.AI 通用 API Key，点击 **Save key**。页面显示 **Saved** 和 **Active key: OpenAI** 后，回到 Sales Dashboard。[Z.AI API 快速开始](https://docs.z.ai/guides/overview/quick-start)
 
@@ -273,9 +274,19 @@ AI Assistant 调用模型时，请求从 FastCRM 的 Pod 经公网 NAT 网关发
 
 ## 6. 用 Agent 创建主题切换需求
 
-在 CodeArts Agent 中选择 `fastcrm-base` Scrum 项目，从下方选一版提示词提交。两版都使用演示项目的实际项目 ID 和仓库 SSH 地址。先核对 Agent 列出的工作项，确认后再创建。
+下图展开了总图中的 **CodeArts Agent IDE**。在同一个 IDE 里为产品经理、SE 和开发人员分别开启会话，按图中的工作项编号交接。
 
-### 中文提示词
+![FastCRM 主题切换的三角色交接。产品经理创建 Epic、Feature、Story，SE 根据 Story 创建子 Task，开发人员读取 Task 和父 Story，提交关联 Task 的 MR。](./images/00-fastcrm-req-flow.svg)
+
+[打开三角色架构图（HTML）](./images/00-fastcrm-req-flow.html)
+
+演练时也可以让三个会话分别读取演示 Skill，再给出各自的角色和本次输入。[三角色 Skill Demo](./fastcrm-req-flow-demo/SKILL.md)
+
+### 6.1 产品经理创建 Epic、Feature 和 Story
+
+产品经理可以先说一句需求：「晚上看商机时，能一键切换深浅色，并记住我上次的选择吗？」在 CodeArts Agent 中选择 `fastcrm-base` Scrum 项目。下方两版是首次演示用的完整提示词，使用演示项目的实际项目 ID 和仓库 SSH 地址。先核对 Agent 列出的工作项，确认后再创建。
+
+**中文提示词**
 
 ```text
 请在 CodeArts Req 的 fastcrm-base 项目（project_id 6dd86f9d0ca445f5815727acccca48b6，Scrum）中创建一组工作项，用于 FastCRM 基础仓的第一次增量开发。本次只创建工作项，不要创建仓库、不要写代码、不要建流水线。
@@ -315,7 +326,7 @@ AI Assistant 调用模型时，请求从 FastCRM 的 Pod 经公网 NAT 网关发
 - 必填字段按项目默认值处理；需要我决定的先问我，不要猜
 ```
 
-### English prompt
+**English prompt**
 
 ```text
 Please create a set of work items in the CodeArts Req project "fastcrm-base" (project_id 6dd86f9d0ca445f5815727acccca48b6, Scrum) for the first incremental development on the FastCRM base repository. For this task, only create work items. Do not create a repository, write code, or create a pipeline.
@@ -355,7 +366,7 @@ Execution requirements:
 - Use project defaults for required fields. If a field needs my decision, ask me instead of guessing.
 ```
 
-演示使用英文提示词。创建后打开 **CodeArts Req** 的需求列表，检查父子层级和初始状态。后续开发使用实际创建的 Story ID。
+演示使用英文提示词。创建后打开 **CodeArts Req** 的需求列表，检查父子层级和初始状态，把实际创建的 Story ID 交给 SE。
 
 | 类型 | 演示 ID | 标题 | 父项 |
 | --- | --- | --- | --- |
@@ -365,25 +376,75 @@ Execution requirements:
 
 ![CodeArts Req 展示 Epic、Feature、Story 的层级及 New 状态](./images/22-req-tree.png)
 
-## 7. 从 Story 开发到上线验收
+### 6.2 SE 接手 Story 并创建 Task
+
+在同一个 IDE 里新建 SE 会话，打开 `fastcrm-base` 工作区。SE 凭产品经理交来的 Story `#3753223`，从 Req 读取需求和验收标准，再对照主题增量前的代码基线做技术拆解。复现时填入自己的项目 ID 和上一步返回的 Story ID。
+
+这次改动可以收在一条子 Task「实现深浅色主题切换与偏好保存」里，下面三项写进 Task 的描述。
+
+| 范围 | 技术动作和完成条件 |
+| --- | --- |
+| 顶栏与业务页 `web/layout.py` | 在共用布局增加主题开关，用 `localStorage` 记录选择。顶栏点按即时生效，刷新或进入其他业务页时恢复同一主题，深色下的文字、卡片、表格和表单保持可读。 |
+| 登录页 `web_app.py` | 登录页复用主题初始化。退出后登录页仍应用已选主题，再次登录后业务页继续沿用该选择。 |
+| 回归 `tests/test_access.py` 及本地页面 | 运行 `pytest`，按第 7.3 节检查关键页面的浅色、深色、刷新、跳转和重新登录。 |
+
+**中文提示词**
+
+```text
+我是 FastCRM 的 SE。请在 CodeArts Req 的 fastcrm-base Scrum 项目（project_id 6dd86f9d0ca445f5815727acccca48b6）读取 Story #3753223 的描述和验收标准。
+
+结合当前 fastcrm-base 工作区的布局、登录页和现有测试，把需求整理成一条「实现深浅色主题切换与偏好保存」Task 草稿。写清改动位置、实现步骤和可观察的完成条件，并对应到 Story 的验收标准。
+
+我确认草稿后，请在同一项目内查重，复用已有同义子项或在 #3753223 下创建 Task（tracker_id=2，parent_issue_id=3753223）。创建后回读父项，返回实际 Task 编号、链接和完成条件。本次只做技术拆解和工作项操作。
+```
+
+**English prompt**
+
+```text
+I am the SE for FastCRM. Read Story #3753223 and its acceptance criteria in the CodeArts Req Scrum project fastcrm-base (project_id 6dd86f9d0ca445f5815727acccca48b6).
+
+Inspect the shared layout, login page, and existing tests in the fastcrm-base workspace. Draft one Task named "Implement dark/light theme switching and persist the preference". Describe the affected files, implementation steps, and observable completion criteria. Tie them to the Story's acceptance criteria.
+
+After I confirm the draft, check for an equivalent child in the same project. Reuse it or create a Task under #3753223 (tracker_id=2, parent_issue_id=3753223). Read the Task back to verify its parent, then return its actual ID, link, and completion criteria. Limit this session to technical breakdown and work item operations.
+```
+
+演示使用英文提示词补录子 Task，当时工作区已包含主题提交 `be9e758`。
+
+1. **读取 Story 并起草 Task**。在 SE 会话发送提示词。Agent 读取 Story `#3753223`，检查共用布局、登录页和测试，再整理 Task 草稿供确认。
+
+   ![SE 会话中的 Agent 开始读取 Story #3753223 并检查工作区](./images/22a-se-read-story.png)
+
+2. **确认草稿并创建 Task**。核对草稿的改动范围和完成条件后，确认创建。演示中 Agent 在项目内查重后创建了子 Task `#3753534`，并返回详情入口和四条完成条件。
+
+   ![Agent 返回子 Task #3753534 的控制台路径和四条完成条件](./images/22b-se-task-result.png)
+
+3. **在 Req 查看工作项层级**。打开 **CodeArts Req → Work Items**，在树形列表展开 Story `#3753223`，确认其下显示子 Task `#3753534`，状态为 **New**。
+
+   ![Req 工作项树显示 Story #3753223 下的子 Task #3753534 和 New 状态](./images/22c-req-task-tree.png)
+
+4. **核对 Task 详情并交接**。打开 Task 详情，在 **Description** 中点击 **More** 展开完整描述，核对改动文件、实现步骤和完成条件。在 **ParentId** 核对父项为 Story `#3753223`，再把 Task 编号交给开发。
+
+   ![Task #3753534 的详情显示实现步骤和 ParentId 字段](./images/22d-req-task-detail.png)
+
+## 7. 从 Task 或 Story 开发到上线验收
 
 ### 7.1 让 Agent 开发并提交 MR
 
-在本地 `fastcrm-base` 工作区新建 CodeArts Agent 会话，从下方选一版提示词提交。两版都使用演示项目的实际项目 ID、仓库 SSH 地址和工作项编号。
+开发人员在本地 `fastcrm-base` 工作区新建会话。用第 6.2 节交接的 Task 编号替换提示词中的 `<WORK_ITEM_ID>`，Agent 会读 Task 的工作范围和父 Story 的验收标准。直接从 Story 开发时，填入 Story 编号。复现时也要换成自己的项目 ID 和仓库地址。
+
+若要提交本次主题改动的 MR，在第 2 节导入基线代码后、`main` 尚未包含主题功能时运行下方提示词。使用已交付的演示仓库时，可以按本节回看原 MR。
 
 **中文提示词**
 
 ```text
 你在 CodeArts 的 fastcrm-base 项目（project_id 6dd86f9d0ca445f5815727acccca48b6）和 fastcrm-base 代码仓（SSH：git@codehub.devcloud.ap-southeast-3.huaweicloud.com:6dd86f9d0ca445f5815727acccca48b6/fastcrm-base.git）里工作。请用中文回复。
 
-任务：实现 Story #3753223「Add a theme toggle to the top bar and remember the choice」（父 Feature #3753222，Epic #3753221）。开始前先从 CodeArts Req 读取这条 Story 的完整描述和验收标准。
+请实现 CodeArts Req 工作项 #<WORK_ITEM_ID>。先查询工作项类型。若是 Task，读取 Task 的描述和父 Story 的完整验收标准，按 Task 划定的范围实现。若是 Story，按其描述和验收标准实现。
 
-要求：
-- 只在 fastcrm-base 仓库里实现，不要新建仓库或流水线，不要从其他仓库复制代码。
-- 从 main 切分支 feature/theme-toggle-3753223，提交信息带 #3753223。
-- 改完跑 pytest，报告结果。
-- 推分支并创建到 main 的 MR，不要直接改 main，不要合并。
-- 开始前先给我一个不超过 8 行的实现计划。
+1. 在 fastcrm-base 工作区给出不超过 8 行的实现计划。
+2. 从 main 切分支 feature/theme-toggle-<WORK_ITEM_ID>，提交信息带工作项编号。
+3. 运行 pytest，并在 http://localhost:5006/login 按工作项验收标准验证主题切换和偏好保留，报告结果。
+4. 推送分支并创建目标为 main 的 MR。在 Repo 的关联工作项栏选中本次 Task 或 Story，返回 MR 链接、关联编号和验证结果。MR 留待人工评审和合并。
 ```
 
 **English prompt**
@@ -391,24 +452,23 @@ Execution requirements:
 ```text
 You are working in the CodeArts project "fastcrm-base" (project_id 6dd86f9d0ca445f5815727acccca48b6) and the repository "fastcrm-base" (SSH: git@codehub.devcloud.ap-southeast-3.huaweicloud.com:6dd86f9d0ca445f5815727acccca48b6/fastcrm-base.git).
 
-Task: implement Story #3753223 "Add a theme toggle to the top bar and remember the choice" (parent Feature #3753222, Epic #3753221). Read the full description and acceptance criteria from CodeArts Req before you start.
+Implement CodeArts Req work item #<WORK_ITEM_ID>. Look up its type first. For a Task, read its description and the parent Story's full acceptance criteria, then implement the Task's scope. For a Story, use its own description and acceptance criteria.
 
-Requirements:
-- Implement only in the fastcrm-base repository. Do not create a new repository or pipeline, and do not copy code from another repository.
-- Create a branch from main: feature/theme-toggle-3753223. Include #3753223 in the commit message.
-- Run pytest after the change and report the result.
-- Push the branch and create a merge request to main. Do not commit directly to main, and do not merge.
-- If you cannot create the merge request, push the branch and give me the MR link.
-- Before editing, give me an implementation plan of no more than 8 lines.
+1. Give me an implementation plan of up to 8 lines for the fastcrm-base workspace.
+2. Create feature/theme-toggle-<WORK_ITEM_ID> from main. Include the work item ID in the commit message.
+3. Run pytest. At http://localhost:5006/login, verify theme switching and preference persistence against the acceptance criteria and report the results.
+4. Push the branch and open an MR targeting main. Select the Task or Story in the Repo work item association field. Return the MR link, associated ID, and verification results. Leave review and merge to a human.
 ```
 
-演示中的 Agent 修改了 `web/layout.py`、`web_app.py` 和 `tests/test_access.py`，在顶栏加入主题开关，用 `localStorage` 的 `crmTheme` 保存选择。Agent 报告本地 `pytest` 为 **14 passed，1 warning**，并推送了提交 `be9e758`。
+本地验收通过后，在 **Repo → 合并请求（Merge Requests）** 打开 MR，核对目标分支为 `main`。若 Agent 只完成了推送，在这里手动创建 MR。打开详情页右侧的 **CodeArts Req Work Items to Associate**，选中本次实际使用的工作项。走 Task 路径时，从关联栏点开 Task，并在 Req 检查父 Story 是否与 SE 交接时一致。人工评审通过后再合入 `main`。[CodeArts Repo 工作项关联操作](https://support.huaweicloud.com/usermanual-codeartsrepo/codeartsrepo_03_0056.html)
 
-![Agent 汇报测试结果、主题提交、分支推送和 MR](./images/23-agent-result.png)
+**原演示记录**
 
-在 **Repo → 合并请求（Merge Requests）** 查看 `!1`，确认源分支为 `feature/theme-toggle-3753223`、目标分支为 `main`。若 Agent 只完成推送，可在这里手动创建 MR。按演示流程，人工审查后将变更合入 `main`。
+首次演示从 Story `#3753223` 直接开发。Agent 修改了 `web/layout.py`、`web_app.py` 和 `tests/test_access.py`，在顶栏加入主题开关，用 `localStorage` 的 `crmTheme` 保存选择。Agent 报告本地 `pytest` 为 **14 passed，1 warning**，并推送了提交 `be9e758`。原 MR `!1` 的源分支为 `feature/theme-toggle-3753223`，目标分支为 `main`，评审后人工合入。
 
-![CodeArts Repo 展示待审核的 MR 以及源分支和目标分支](./images/24-mr.png)
+![Agent 汇报从 Story 直接开发的测试结果、主题提交、分支推送和 MR](./images/23-agent-result.png)
+
+![CodeArts Repo 中原演示的 MR !1 及其源分支和目标分支](./images/24-mr.png)
 
 ### 7.2 核对自动运行和镜像部署
 

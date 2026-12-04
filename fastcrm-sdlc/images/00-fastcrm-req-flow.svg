@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 730" width="1440" height="730" role="img" aria-labelledby="diagram-title diagram-desc">
+    <title id="diagram-title">FastCRM 需求到开发架构</title>
+    <desc id="diagram-desc">CodeArts Agent IDE 中的三个会话。产品经理根据深浅色主题需求创建 Epic、Feature 和 Story。SE 凭 Story 编号读取验收标准，把技术拆解建成 Story 的子 Task。开发人员凭 Task 编号读取 Task 和父 Story，在本地实现和验证，从 CodeArts Repo 提交关联 Task 的合并请求。人工评审合并后进入现有流水线。</desc>
+    <style>
+      svg {
+        --paper: #fcfdff;
+        --ink: #142842;
+        --muted: #506780;
+        --accent: #28578e;
+        --line: #b1c4da;
+        --cloud: #f1f6fc;
+        --step: #f7fbff;
+        --focus: #b43e4b;
+        --focus-bg: #fff8f8;
+        --font: "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", system-ui, sans-serif;
+        font-family: var(--font);
+      }
+      text { fill: var(--ink); font-weight: 500; }
+      .heading { font-size: 42px; font-weight: 700; letter-spacing: -.015em; }
+      .role { font-size: 30px; font-weight: 700; }
+      .service { font-size: 26px; font-weight: 700; }
+      .action { font-size: 23px; font-weight: 700; }
+      .detail { font-size: 20px; fill: var(--muted); }
+      .key { font-size: 20px; font-weight: 700; fill: var(--accent); }
+      .label { font-size: 18px; fill: var(--muted); }
+      .handoff { font-size: 18px; font-weight: 700; fill: var(--accent); }
+      .caption { font-size: 18px; font-weight: 700; fill: var(--focus); }
+      .ide { fill: var(--focus-bg); stroke: var(--focus); stroke-width: 2; }
+      .role-card, .item { fill: var(--paper); stroke: var(--line); stroke-width: 1.4; }
+      .se-card, .task { fill: var(--step); stroke: var(--accent); stroke-width: 1.5; }
+      .cloud { fill: var(--cloud); stroke: var(--line); stroke-width: 1.4; }
+      .icon-bg { fill: var(--cloud); }
+      .icon { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .arrival { fill: var(--accent); }
+      .wire { fill: none; stroke: var(--accent); stroke-width: 2.5; marker-end: url(#arrow); }
+      .wire-two-way { marker-start: url(#arrow); }
+      .association { stroke-dasharray: 5 4; }
+      .connection { stroke: var(--line); stroke-width: 1.4; }
+    </style>
+    <defs>
+      <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+        <path class="arrival" d="M0 0 10 5 0 10Z"/>
+      </marker>
+    </defs>
+    <rect width="1440" height="730" fill="var(--paper)"/>
+    <text x="42" y="40" class="caption">FastCRM 交付与运行架构 · IDE 展开</text>
+    <text x="42" y="94" class="heading">主题切换需求如何交到开发手里</text>
+
+    <rect x="42" y="125" width="1356" height="342" rx="17" class="ide"/>
+    <g class="icon" transform="translate(67 148)" aria-hidden="true">
+      <rect width="27" height="18" rx="2"/>
+      <path d="M13.5 18v6m-6.5 0h13"/>
+    </g>
+    <text x="108" y="171" class="service">CodeArts Agent IDE</text>
+    <text x="1373" y="169" text-anchor="end" class="label">同一 IDE · 三个独立会话</text>
+
+    <g id="product-manager">
+      <rect x="66" y="202" width="342" height="231" rx="13" class="role-card"/>
+      <rect x="88" y="224" width="47" height="47" rx="11" class="icon-bg"/>
+      <g class="icon" transform="translate(98 236)" aria-hidden="true">
+        <path d="M3 0h21a3 3 0 0 1 3 3v13a3 3 0 0 1-3 3h-9l-6 5v-5H3a3 3 0 0 1-3-3V3a3 3 0 0 1 3-3Z"/>
+        <path d="M6 7h15M6 12h10"/>
+      </g>
+      <text x="151" y="259" class="role">产品经理</text>
+      <path d="M88 288h298" class="connection"/>
+      <text x="88" y="326" class="action">用一句话提出主题需求</text>
+      <text x="88" y="363" class="detail">确认需求范围和验收标准</text>
+      <text x="88" y="398" class="detail">创建 Epic → Feature → Story</text>
+    </g>
+
+    <g id="systems-engineer">
+      <rect x="549" y="202" width="342" height="231" rx="13" class="se-card"/>
+      <rect x="571" y="224" width="47" height="47" rx="11" class="icon-bg"/>
+      <g class="icon" transform="translate(580 234)" aria-hidden="true">
+        <rect x="9" width="11" height="8" rx="2"/>
+        <path d="M14.5 8v5m-10 4v-4h20v4"/>
+        <rect x="0" y="17" width="9" height="8" rx="2"/>
+        <rect x="20" y="17" width="9" height="8" rx="2"/>
+      </g>
+      <text x="634" y="259" class="role">SE</text>
+      <path d="M571 288h298" class="connection"/>
+      <text x="571" y="326" class="action">把 Story 拆成开发 Task</text>
+      <text x="571" y="363" class="detail">读取 Story，明确范围和实现步骤</text>
+      <text x="571" y="398" class="detail">确认完成条件，创建子 Task</text>
+    </g>
+
+    <g id="developer">
+      <rect x="1032" y="202" width="342" height="231" rx="13" class="role-card"/>
+      <rect x="1054" y="224" width="47" height="47" rx="11" class="icon-bg"/>
+      <g class="icon" transform="translate(1063 237)" aria-hidden="true">
+        <path d="m7 4-6 6 6 6m16-12 6 6-6 6m-6-15-4 18"/>
+      </g>
+      <text x="1117" y="259" class="role">开发人员</text>
+      <path d="M1054 288h298" class="connection"/>
+      <text x="1054" y="326" class="action">按 Task 和父 Story 开发</text>
+      <text x="1054" y="363" class="detail">从 Req 读取任务与验收标准</text>
+      <text x="1054" y="398" class="detail">分支实现 · 本地验收 · 提交 MR</text>
+    </g>
+
+    <g text-anchor="middle">
+      <text x="478.5" y="292" class="handoff">Story ID</text>
+      <path d="M422 312h112" class="wire"/>
+      <text x="478.5" y="345" class="label">#3753223</text>
+      <text x="961.5" y="292" class="handoff">Task ID</text>
+      <path d="M905 312h112" class="wire"/>
+      <text x="961.5" y="345" class="label">创建后返回</text>
+    </g>
+
+    <path d="M237 433v104" class="wire"/>
+    <text x="251" y="509" class="handoff">创建需求树</text>
+    <path d="M720 438v99" class="wire wire-two-way"/>
+    <text x="734" y="509" class="handoff">读 Story / 建 Task</text>
+    <path d="M1203 433v104" class="wire"/>
+    <text x="1217" y="509" class="handoff">推分支 / 提 MR</text>
+
+    <rect x="42" y="539" width="893" height="149" rx="15" class="cloud"/>
+    <text x="65" y="579" class="service">CodeArts Req</text>
+    <text x="913" y="578" text-anchor="end" class="label">fastcrm-base · Scrum</text>
+    <g>
+      <rect x="65" y="597" width="185" height="72" rx="9" class="item"/>
+      <text x="80" y="625" class="key">Epic</text>
+      <text x="80" y="651" class="detail">#3753221</text>
+      <path d="M255 634h25" class="wire"/>
+      <rect x="285" y="597" width="185" height="72" rx="9" class="item"/>
+      <text x="300" y="625" class="key">Feature</text>
+      <text x="300" y="651" class="detail">#3753222</text>
+      <path d="M475 634h25" class="wire"/>
+      <rect x="505" y="597" width="185" height="72" rx="9" class="item"/>
+      <text x="520" y="625" class="key">Story</text>
+      <text x="520" y="651" class="detail">#3753223</text>
+      <path d="M695 634h25" class="wire"/>
+      <rect x="725" y="597" width="187" height="72" rx="9" class="task"/>
+      <text x="740" y="625" class="key">Task</text>
+      <text x="740" y="651" class="detail">技术拆解</text>
+    </g>
+
+    <text x="992" y="612" text-anchor="middle" class="handoff">关联 Task</text>
+    <path d="M1038 634h-93" class="wire association"/>
+    <rect x="1050" y="539" width="348" height="149" rx="15" class="cloud"/>
+    <text x="1073" y="579" class="service">CodeArts Repo</text>
+    <text x="1073" y="616" class="detail">fastcrm-base · main</text>
+    <text x="1073" y="652" class="detail">人工评审合并后触发 Pipeline</text>
+  </svg>
