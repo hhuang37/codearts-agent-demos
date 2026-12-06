@@ -2,13 +2,13 @@
 
 > 语言：**中文** ｜ [English](report.md)
 
-由 `.github/scripts/collect_traffic.py` 于 2026-12-05 自动生成——请勿手改。原始数据：[history.json](history.json)。
+由 `.github/scripts/collect_traffic.py` 于 2026-12-06 自动生成——请勿手改。原始数据：[history.json](history.json)。
 
 ## 近 14 天汇总
 
 | 浏览 | 浏览访客 | 克隆 | 独立克隆者 | 视频下载 |
 | ---: | ---: | ---: | ---: | ---: |
-| 177 | 54 | 139 | 73 | 109 |
+| 185 | 54 | 165 | 83 | 110 |
 
 ![每日浏览与克隆](chart.svg)
 
@@ -16,6 +16,7 @@
 
 | 日期（UTC） | 浏览 | 浏览访客 | 克隆 | 独立克隆者 | 视频下载* |
 | ---: | ---: | ---: | ---: | ---: | --- |
+| 2026-12-04 | 18 | 4 | 28 | 15 | 109 |
 | 2026-12-03 | 46 | 14 | 6 | 6 | 109 |
 | 2026-12-02 | 22 | 9 | 36 | 21 | 103 |
 | 2026-12-01 | 10 | 6 | 4 | 4 | 103 |
@@ -75,42 +76,40 @@
 | 2026-10-08 | 9 | 4 | 17 | 10 | 33 |
 | 2026-10-07 | 5 | 2 | 5 | 4 | 33 |
 | 2026-10-06 | 45 | 3 | 32 | 18 | 33 |
-| 2026-10-05 | 6 | 1 | 4 | 2 | – |
 
 \* 视频下载为当日快照的累计值；– 表示当日无快照。
 
 ## 热门文件夹与页面
 
-由 GitHub Top10 页面快照（2026-12-05，近 14 天聚合）归并而来，文件夹合计为下限。
+由 GitHub Top10 页面快照（2026-12-06，近 14 天聚合）归并而来，文件夹合计为下限。
 
 ![各文件夹浏览量](folders.svg)
 
 | 文件夹 | 浏览 | 访客 |
 | --- | ---: | ---: |
-| （仓库根目录） | 86 | 57 |
+| （仓库根目录） | 88 | 57 |
+| fastcrm-sdlc | 20 | 5 |
 | customagent | 16 | 9 |
 | sdd | 12 | 8 |
-| fastcrm-sdlc | 8 | 3 |
-| codebase | 4 | 3 |
 
 ### 热门页面 Top10
 
 | 路径 | 浏览 | 访客 |
 | --- | ---: | ---: |
-| `/` | 53 | 32 |
-| `/blob/main/README.zh-CN.md` | 17 | 15 |
-| `/tree/main` | 16 | 10 |
+| `/` | 55 | 33 |
+| `/tree/main` | 18 | 10 |
+| `/blob/main/README.zh-CN.md` | 15 | 14 |
+| `/blob/main/fastcrm-sdlc/README.zh-CN.md` | 13 | 3 |
 | `/blob/main/sdd/sdd_readme.en.md` | 8 | 5 |
-| `/blob/main/fastcrm-sdlc/README.zh-CN.md` | 8 | 3 |
+| `/blob/main/fastcrm-sdlc/README.md` | 7 | 2 |
 | `/blob/main/customagent/docs/deep-research-custom-agent-demo.md` | 6 | 4 |
 | `/blob/main/customagent/docs/deep-research-custom-agent-demo.zh-CN.md` | 6 | 2 |
 | `/blob/main/sdd/sdd_readme.zh-CN.md` | 4 | 3 |
-| `/tree/main/codebase` | 4 | 3 |
 | `/tree/main/customagent/docs` | 4 | 3 |
 
 ## Release 下载量
 
-截至 2026-12-05 各资产的累计下载次数。
+截至 2026-12-06 各资产的累计下载次数。
 
 ![各 release 资产下载量](downloads.svg)
 
@@ -119,10 +118,10 @@
 | v0.1.0 | `codebases_demo.mp4` | 33 |
 | v0.4.0 | `customagent-demo.mp4` | 18 |
 | v0.3.0 | `agentteams-demo.mp4` | 18 |
-| v0.7.0 | `frontend-demo.mp4` | 13 |
+| v0.7.0 | `frontend-demo.mp4` | 14 |
 | v0.2.0 | `sdd_demo.mp4` | 12 |
 | v0.6.0 | `huaweiskill_demo.mp4` | 8 |
 | v0.5.0 | `cli_serve_demo.mp4` | 7 |
 
-**Total: 109**
+**Total: 110**
 
