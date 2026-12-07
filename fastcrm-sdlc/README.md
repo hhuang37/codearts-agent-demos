@@ -2,12 +2,6 @@
 
 > Language: **English** ｜ [简体中文](README.zh-CN.md)
 
-![FastCRM delivery and runtime architecture. CodeArts Pipeline builds an image and deploys it to CCE. The browser connects through ELB and an EIP. FastCRM calls Z.AI through a public NAT gateway.](./images/00-fastcrm-architecture-en.png)
-
-Using FastCRM as the example, first run the application locally, import the code into CodeArts Repo, and build the image and deploy it to CCE manually. Once the baseline is verified, use CodeArts Agent to create the "light and dark theme toggle" requirement, implement it, and open a merge request, then deliver the update through the pipeline.
-
-All cloud resources in the demo are in **AP-Singapore (`ap-southeast-3`)**. The project, repository, and workload are each named `fastcrm-base`, and the repository's default branch is `main`. When reproducing the demo, replace the project ID, SSH URL, image organization, and public IP address with your own resource values.
-
 ## What This Demo Shows
 
 - **From hand-offs to one workflow:** the same requirement, a light/dark theme toggle, used to pass through five roles that each drove their own tool and checked every hand-off. Now CodeArts Agent runs it through a single `/req-flow`.
@@ -15,6 +9,12 @@ All cloud resources in the demo are in **AP-Singapore (`ap-southeast-3`)**. The 
 - **CodeArts drives the tools, people review:** writing the demand, splitting tasks, coding, passing checks, and releasing are carried out by CodeArts through Req, Repo, TestPlan, Check, and Pipeline; people confirm and review. The slide states an end-to-end efficiency target of 50%+.
 
 ![One page for the whole story: from "Traditional · Fragmented workflow" to "Now · Unified workflow /req-flow", with CodeArts Agent across five roles](./images/00-what-this-demo-shows-en.png)
+
+![FastCRM delivery and runtime architecture. CodeArts Pipeline builds an image and deploys it to CCE. The browser connects through ELB and an EIP. FastCRM calls Z.AI through a public NAT gateway.](./images/00-fastcrm-architecture-en.png)
+
+Using FastCRM as the example, first run the application locally, import the code into CodeArts Repo, and build the image and deploy it to CCE manually. Once the baseline is verified, use CodeArts Agent to create the "light and dark theme toggle" requirement, implement it, and open a merge request, then deliver the update through the pipeline.
+
+All cloud resources in the demo are in **AP-Singapore (`ap-southeast-3`)**. The project, repository, and workload are each named `fastcrm-base`, and the repository's default branch is `main`. When reproducing the demo, replace the project ID, SSH URL, image organization, and public IP address with your own resource values.
 
 ## 1. Set up CodeArts
 
