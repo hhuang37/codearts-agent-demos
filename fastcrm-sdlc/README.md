@@ -8,6 +8,14 @@ Using FastCRM as the example, first run the application locally, import the code
 
 All cloud resources in the demo are in **AP-Singapore (`ap-southeast-3`)**. The project, repository, and workload are each named `fastcrm-base`, and the repository's default branch is `main`. When reproducing the demo, replace the project ID, SSH URL, image organization, and public IP address with your own resource values.
 
+## What This Demo Shows
+
+- **From hand-offs to one workflow:** the same requirement, a light/dark theme toggle, used to pass through five roles that each drove their own tool and checked every hand-off. Now CodeArts Agent runs it through a single `/req-flow`.
+- **Five roles on one requirement ID:** the product manager, SE, developer, tester, and ops engineer all work under the same requirement ID, so hand-offs no longer rely on verbal briefs and progress is traced by requirement.
+- **CodeArts drives the tools, people review:** writing the demand, splitting tasks, coding, passing checks, and releasing are carried out by CodeArts through Req, Repo, TestPlan, Check, and Pipeline; people confirm and review. The slide states an end-to-end efficiency target of 50%+.
+
+![One page for the whole story: from "Traditional · Fragmented workflow" to "Now · Unified workflow /req-flow", with CodeArts Agent across five roles](./images/00-what-this-demo-shows-en.png)
+
 ## 1. Set up CodeArts
 
 ### 1.1 Install the IDE and subscribe to CodeArts
