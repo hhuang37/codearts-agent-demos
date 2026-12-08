@@ -8,7 +8,7 @@
 
 - **From hand-offs to one workflow:** the same requirement, a light/dark theme toggle, used to pass through five roles that each drove their own tool and checked every hand-off. Now CodeArts Agent runs it through a single `/req-flow`.
 - **Five roles on one requirement ID:** the product manager, SE, developer, tester, and ops engineer all work under the same requirement ID, so hand-offs no longer rely on verbal briefs and progress is traced by requirement.
-- **CodeArts drives the tools, people review:** writing the demand, splitting tasks, coding, passing checks, and releasing are carried out by CodeArts through Req, Repo, TestPlan, Check, and Pipeline; people confirm and review. The slide states an end-to-end efficiency target of 50%+.
+- **CodeArts drives the tools, people review:** writing the demand, splitting tasks, coding, passing checks, and releasing are carried out by CodeArts through Req, Repo, TestPlan, Check, and Pipeline; people confirm and review. The slide states an end-to-end efficiency target of 50%+. [English slides](https://huaweiaislides.qwadada.workers.dev/ppts/fastcrm/inspire?lang=en#slide=1) ｜ [中文版演示文稿](https://huaweiaislides.qwadada.workers.dev/ppts/fastcrm/inspire?lang=zh#slide=1)
 
 ![CodeArts Agent uses /req-flow to coordinate five roles under one requirement ID, from writing the requirement to release.](./images/00-what-this-demo-shows-en.png)
 

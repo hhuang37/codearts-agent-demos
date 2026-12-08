@@ -8,7 +8,7 @@
 
 - **从分段交接到一条工作流**：同一个需求「深浅色主题切换」，过去由五个角色各自操作工具、逐环节交接核对；现在由 CodeArts Agent 串起同一条 `/req-flow`。
 - **五个角色沿用同一需求编号**：产品经理、SE、开发、测试、运维在同一个需求编号下工作，交接不再靠口头转述，进度和结果按需求统一追踪。
-- **码道调用工具，人工把关**：写需求、拆任务、写代码、过检查、上线五步由码道调用 CodeArts Req、Repo、TestPlan、Check 和 Pipeline 完成，人只做确认与审核。页面标注的全流程提效目标是 50%+。
+- **码道调用工具，人工把关**：写需求、拆任务、写代码、过检查、上线五步由码道调用 CodeArts Req、Repo、TestPlan、Check 和 Pipeline 完成，人只做确认与审核。页面标注的全流程提效目标是 50%+。 [中文版演示文稿](https://huaweiaislides.qwadada.workers.dev/ppts/fastcrm/inspire?lang=zh#slide=1) ｜ [English slides](https://huaweiaislides.qwadada.workers.dev/ppts/fastcrm/inspire?lang=en#slide=1)
 
 ![CodeArts Agent 通过 /req-flow 串联五个角色，共用一个需求编号，从写需求到发布上线。](./images/00-what-this-demo-shows.png)
 
