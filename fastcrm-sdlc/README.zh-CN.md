@@ -2,15 +2,17 @@
 
 > 语言：**简体中文** ｜ [English](README.md)
 
+> [中文版演示文稿](https://huaweiaislides.qwadada.workers.dev/ppts/fastcrm/inspire?lang=zh#slide=1) ｜ [English slides](https://huaweiaislides.qwadada.workers.dev/ppts/fastcrm/inspire?lang=en#slide=1)
+
 ## 这个 Demo 要展示什么
 
 - **从分段交接到一条工作流**：同一个需求「深浅色主题切换」，过去由五个角色各自操作工具、逐环节交接核对；现在由 CodeArts Agent 串起同一条 `/req-flow`。
 - **五个角色沿用同一需求编号**：产品经理、SE、开发、测试、运维在同一个需求编号下工作，交接不再靠口头转述，进度和结果按需求统一追踪。
 - **码道调用工具，人工把关**：写需求、拆任务、写代码、过检查、上线五步由码道调用 CodeArts Req、Repo、TestPlan、Check 和 Pipeline 完成，人只做确认与审核。页面标注的全流程提效目标是 50%+。
 
-![一张图看完整条主线：从「传统 · 分段交接」到「现在 · 统一工作流 /req-flow」，CodeArts Agent 贯穿五个角色](./images/00-what-this-demo-shows.png)
+![CodeArts Agent 通过 /req-flow 串联五个角色，共用一个需求编号，从写需求到发布上线。](./images/00-what-this-demo-shows.png)
 
-![FastCRM 交付与运行架构。CodeArts 流水线构建镜像并部署到 CCE，浏览器经 ELB 和 EIP 访问，应用经公网 NAT 调用 Z.AI。](./images/00-fastcrm-architecture.png)
+![FastCRM 交付与运行架构。CodeArts Req 中的 Story 拆为 Task，Task 关联 CodeArts Repo 中的 MR。流水线检查代码、构建镜像并部署到 CCE。浏览器经 ELB 和 EIP 访问，应用经公网 NAT 调用模型 API。](./images/00-fastcrm-architecture.png)
 
 以 FastCRM 为例，先在本地运行应用，把代码导入 CodeArts Repo，手动构建镜像并部署到 CCE。基线验证后，再用 CodeArts Agent 创建「深浅色主题切换」需求、开发并提交合并请求，通过流水线交付更新。
 

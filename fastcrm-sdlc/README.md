@@ -2,15 +2,17 @@
 
 > Language: **English** ｜ [简体中文](README.zh-CN.md)
 
+> [English slides](https://huaweiaislides.qwadada.workers.dev/ppts/fastcrm/inspire?lang=en#slide=1) ｜ [中文版演示文稿](https://huaweiaislides.qwadada.workers.dev/ppts/fastcrm/inspire?lang=zh#slide=1)
+
 ## What This Demo Shows
 
 - **From hand-offs to one workflow:** the same requirement, a light/dark theme toggle, used to pass through five roles that each drove their own tool and checked every hand-off. Now CodeArts Agent runs it through a single `/req-flow`.
 - **Five roles on one requirement ID:** the product manager, SE, developer, tester, and ops engineer all work under the same requirement ID, so hand-offs no longer rely on verbal briefs and progress is traced by requirement.
 - **CodeArts drives the tools, people review:** writing the demand, splitting tasks, coding, passing checks, and releasing are carried out by CodeArts through Req, Repo, TestPlan, Check, and Pipeline; people confirm and review. The slide states an end-to-end efficiency target of 50%+.
 
-![One page for the whole story: from "Traditional · Fragmented workflow" to "Now · Unified workflow /req-flow", with CodeArts Agent across five roles](./images/00-what-this-demo-shows-en.png)
+![CodeArts Agent uses /req-flow to coordinate five roles under one requirement ID, from writing the requirement to release.](./images/00-what-this-demo-shows-en.png)
 
-![FastCRM delivery and runtime architecture. CodeArts Pipeline builds an image and deploys it to CCE. The browser connects through ELB and an EIP. FastCRM calls Z.AI through a public NAT gateway.](./images/00-fastcrm-architecture-en.png)
+![FastCRM delivery and runtime architecture. A CodeArts Req Story is broken down into a Task linked to a merge request in CodeArts Repo. CodeArts Pipeline checks the code, builds the image, and deploys to CCE. The browser connects through ELB and an EIP, and FastCRM calls the model API through a public NAT gateway.](./images/00-fastcrm-architecture-en.png)
 
 Using FastCRM as the example, first run the application locally, import the code into CodeArts Repo, and build the image and deploy it to CCE manually. Once the baseline is verified, use CodeArts Agent to create the "light and dark theme toggle" requirement, implement it, and open a merge request, then deliver the update through the pipeline.
 
