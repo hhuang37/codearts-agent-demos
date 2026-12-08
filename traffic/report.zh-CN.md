@@ -2,13 +2,13 @@
 
 > 语言：**中文** ｜ [English](report.md)
 
-由 `.github/scripts/collect_traffic.py` 于 2026-12-07 自动生成——请勿手改。原始数据：[history.json](history.json)。
+由 `.github/scripts/collect_traffic.py` 于 2026-12-08 自动生成——请勿手改。原始数据：[history.json](history.json)。
 
 ## 近 14 天汇总
 
 | 浏览 | 浏览访客 | 克隆 | 独立克隆者 | 视频下载 |
 | ---: | ---: | ---: | ---: | ---: |
-| 187 | 54 | 190 | 95 | 110 |
+| 226 | 52 | 209 | 102 | 115 |
 
 ![每日浏览与克隆](chart.svg)
 
@@ -16,6 +16,8 @@
 
 | 日期（UTC） | 浏览 | 浏览访客 | 克隆 | 独立克隆者 | 视频下载* |
 | ---: | ---: | ---: | ---: | ---: | --- |
+| 2026-12-07 | 43 | 4 | 3 | 2 | 110 |
+| 2026-12-06 | 0 | 0 | 27 | 15 | 110 |
 | 2026-12-05 | 2 | 1 | 27 | 15 | 109 |
 | 2026-12-04 | 18 | 4 | 28 | 15 | 109 |
 | 2026-12-03 | 46 | 14 | 6 | 6 | 109 |
@@ -74,54 +76,54 @@
 | 2026-10-11 | 0 | 0 | 29 | 17 | 40 |
 | 2026-10-10 | 64 | 1 | 20 | 11 | 40 |
 | 2026-10-09 | 45 | 12 | 21 | 13 | 39 |
-| 2026-10-08 | 9 | 4 | 17 | 10 | 33 |
-| 2026-10-07 | 5 | 2 | 5 | 4 | 33 |
 
 \* 视频下载为当日快照的累计值；– 表示当日无快照。
 
 ## 热门文件夹与页面
 
-由 GitHub Top10 页面快照（2026-12-07，近 14 天聚合）归并而来，文件夹合计为下限。
+由 GitHub Top10 页面快照（2026-12-08，近 14 天聚合）归并而来，文件夹合计为下限。
 
 ![各文件夹浏览量](folders.svg)
 
 | 文件夹 | 浏览 | 访客 |
 | --- | ---: | ---: |
-| （仓库根目录） | 90 | 57 |
-| fastcrm-sdlc | 20 | 5 |
-| customagent | 16 | 9 |
-| sdd | 12 | 8 |
+| （仓库根目录） | 97 | 56 |
+| fastcrm-sdlc | 33 | 6 |
+| customagent | 12 | 6 |
+| sdd | 8 | 5 |
+| agentteam | 5 | 5 |
+| codebase | 5 | 3 |
 
 ### 热门页面 Top10
 
 | 路径 | 浏览 | 访客 |
 | --- | ---: | ---: |
-| `/` | 56 | 33 |
-| `/tree/main` | 18 | 10 |
-| `/blob/main/README.zh-CN.md` | 16 | 14 |
-| `/blob/main/fastcrm-sdlc/README.zh-CN.md` | 13 | 3 |
+| `/` | 59 | 32 |
+| `/tree/main` | 23 | 11 |
+| `/blob/main/fastcrm-sdlc/README.zh-CN.md` | 21 | 4 |
+| `/blob/main/README.zh-CN.md` | 15 | 13 |
+| `/blob/main/fastcrm-sdlc/README.md` | 12 | 2 |
 | `/blob/main/sdd/sdd_readme.en.md` | 8 | 5 |
-| `/blob/main/fastcrm-sdlc/README.md` | 7 | 2 |
 | `/blob/main/customagent/docs/deep-research-custom-agent-demo.md` | 6 | 4 |
 | `/blob/main/customagent/docs/deep-research-custom-agent-demo.zh-CN.md` | 6 | 2 |
-| `/blob/main/sdd/sdd_readme.zh-CN.md` | 4 | 3 |
-| `/tree/main/customagent/docs` | 4 | 3 |
+| `/blob/main/agentteam/agentteam_readme.md` | 5 | 5 |
+| `/blob/main/codebase/codebase_readme.md` | 5 | 3 |
 
 ## Release 下载量
 
-截至 2026-12-07 各资产的累计下载次数。
+截至 2026-12-08 各资产的累计下载次数。
 
 ![各 release 资产下载量](downloads.svg)
 
 | Tag | 资产 | 下载次数 |
 | --- | --- | ---: |
-| v0.1.0 | `codebases_demo.mp4` | 33 |
-| v0.4.0 | `customagent-demo.mp4` | 18 |
-| v0.3.0 | `agentteams-demo.mp4` | 18 |
+| v0.1.0 | `codebases_demo.mp4` | 34 |
+| v0.4.0 | `customagent-demo.mp4` | 19 |
+| v0.3.0 | `agentteams-demo.mp4` | 19 |
 | v0.7.0 | `frontend-demo.mp4` | 14 |
-| v0.2.0 | `sdd_demo.mp4` | 12 |
-| v0.6.0 | `huaweiskill_demo.mp4` | 8 |
+| v0.2.0 | `sdd_demo.mp4` | 13 |
+| v0.6.0 | `huaweiskill_demo.mp4` | 9 |
 | v0.5.0 | `cli_serve_demo.mp4` | 7 |
 
-**Total: 110**
+**Total: 115**
 
