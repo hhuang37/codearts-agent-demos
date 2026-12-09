@@ -21,13 +21,13 @@ GITHUB_TOKEN=$(gh auth token) python .github/scripts/collect_traffic.py
 
 | Metric | Value | Meaning |
 | --- | ---: | --- |
-| Views (last 14 days) | 226 | page views over the rolling 14-day window ending today |
+| Views (last 14 days) | 231 | page views over the rolling 14-day window ending today |
 | View uniques (last 14 days) | 52 | deduplicated by IP/device over 24 h |
-| Clones (last 14 days) | 209 | full `git clone` only; fetch/pull and Download ZIP excluded |
-| Unique cloners (last 14 days) | 102 | cloner count, 24 h dedup |
+| Clones (last 14 days) | 205 | full `git clone` only; fetch/pull and Download ZIP excluded |
+| Unique cloners (last 14 days) | 100 | cloner count, 24 h dedup |
 | Video downloads (all-time) | 115 | cumulative release-asset downloads since publishing |
 
-As of **2026-12-08** (GitHub's own traffic data lags 1–2 days). Daily breakdown & charts: [report.md](report.md).
+As of **2026-12-09** (GitHub's own traffic data lags 1–2 days). Daily breakdown & charts: [report.md](report.md).
 <!-- STATS:END -->
 
 📊 **Full report with tables** (daily detail, folder visits, release downloads): [English](report.md) ｜ [简体中文](report.zh-CN.md)

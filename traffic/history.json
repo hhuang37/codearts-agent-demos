@@ -503,6 +503,12 @@
       "clones": 3,
       "view_uniques": 4,
       "views": 43
+    },
+    "2026-12-08": {
+      "clone_uniques": 4,
+      "clones": 4,
+      "view_uniques": 4,
+      "views": 24
     }
   },
   "popular_paths": [
@@ -4080,6 +4086,61 @@
           "views": 5
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "items": [
+        {
+          "path": "/hhuang37/codearts-agent-demos",
+          "uniques": 33,
+          "views": 62
+        },
+        {
+          "path": "/hhuang37/codearts-agent-demos/blob/main/fastcrm-sdlc/README.zh-CN.md",
+          "uniques": 5,
+          "views": 29
+        },
+        {
+          "path": "/hhuang37/codearts-agent-demos/tree/main",
+          "uniques": 11,
+          "views": 23
+        },
+        {
+          "path": "/hhuang37/codearts-agent-demos/blob/main/fastcrm-sdlc/README.md",
+          "uniques": 3,
+          "views": 16
+        },
+        {
+          "path": "/hhuang37/codearts-agent-demos/blob/main/README.zh-CN.md",
+          "uniques": 12,
+          "views": 14
+        },
+        {
+          "path": "/hhuang37/codearts-agent-demos/blob/main/sdd/sdd_readme.en.md",
+          "uniques": 5,
+          "views": 7
+        },
+        {
+          "path": "/hhuang37/codearts-agent-demos/tree/main/fastcrm-sdlc",
+          "uniques": 3,
+          "views": 6
+        },
+        {
+          "path": "/hhuang37/codearts-agent-demos/blob/main/agentteam/agentteam_readme.md",
+          "uniques": 5,
+          "views": 5
+        },
+        {
+          "path": "/hhuang37/codearts-agent-demos/blob/main/codebase/codebase_readme.md",
+          "uniques": 3,
+          "views": 5
+        },
+        {
+          "path": "/hhuang37/codearts-agent-demos/blob/main/customagent/docs/deep-research-custom-agent-demo.zh-CN.md",
+          "uniques": 1,
+          "views": 5
+        }
+      ]
     }
   ],
   "release_downloads": [
@@ -6731,6 +6792,47 @@
         }
       ],
       "date": "2026-12-08",
+      "total": 115
+    },
+    {
+      "assets": [
+        {
+          "downloads": 14,
+          "name": "frontend-demo.mp4",
+          "tag": "v0.7.0"
+        },
+        {
+          "downloads": 9,
+          "name": "huaweiskill_demo.mp4",
+          "tag": "v0.6.0"
+        },
+        {
+          "downloads": 7,
+          "name": "cli_serve_demo.mp4",
+          "tag": "v0.5.0"
+        },
+        {
+          "downloads": 19,
+          "name": "customagent-demo.mp4",
+          "tag": "v0.4.0"
+        },
+        {
+          "downloads": 19,
+          "name": "agentteams-demo.mp4",
+          "tag": "v0.3.0"
+        },
+        {
+          "downloads": 13,
+          "name": "sdd_demo.mp4",
+          "tag": "v0.2.0"
+        },
+        {
+          "downloads": 34,
+          "name": "codebases_demo.mp4",
+          "tag": "v0.1.0"
+        }
+      ],
+      "date": "2026-12-09",
       "total": 115
     }
   ]
