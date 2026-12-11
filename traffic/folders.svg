@@ -2,20 +2,20 @@
 <text x="16" y="20" fill="#24292f" font-size="13" font-weight="600">Views by folder (14-day Top-10 aggregate)</text>
 <text x="206" y="59" text-anchor="end" fill="#57606a">(root)</text>
 <rect x="214" y="49" width="498.0" height="16" rx="2" fill="#4C8DFF"/>
-<text x="718.0" y="60" fill="#24292f">99</text>
+<text x="718.0" y="60" fill="#24292f">100</text>
 <text x="206" y="87" text-anchor="end" fill="#57606a">fastcrm-sdlc</text>
-<rect x="214" y="77" width="256.5" height="16" rx="2" fill="#4C8DFF"/>
-<text x="476.5" y="88" fill="#24292f">51</text>
+<rect x="214" y="77" width="278.9" height="16" rx="2" fill="#4C8DFF"/>
+<text x="498.9" y="88" fill="#24292f">56</text>
 <text x="206" y="115" text-anchor="end" fill="#57606a">sdd</text>
-<rect x="214" y="105" width="35.2" height="16" rx="2" fill="#4C8DFF"/>
-<text x="255.2" y="116" fill="#24292f">7</text>
+<rect x="214" y="105" width="34.9" height="16" rx="2" fill="#4C8DFF"/>
+<text x="254.9" y="116" fill="#24292f">7</text>
 <text x="206" y="143" text-anchor="end" fill="#57606a">agentteam</text>
-<rect x="214" y="133" width="25.2" height="16" rx="2" fill="#4C8DFF"/>
-<text x="245.2" y="144" fill="#24292f">5</text>
+<rect x="214" y="133" width="24.9" height="16" rx="2" fill="#4C8DFF"/>
+<text x="244.9" y="144" fill="#24292f">5</text>
 <text x="206" y="171" text-anchor="end" fill="#57606a">codebase</text>
-<rect x="214" y="161" width="25.2" height="16" rx="2" fill="#4C8DFF"/>
-<text x="245.2" y="172" fill="#24292f">5</text>
+<rect x="214" y="161" width="24.9" height="16" rx="2" fill="#4C8DFF"/>
+<text x="244.9" y="172" fill="#24292f">5</text>
 <text x="206" y="199" text-anchor="end" fill="#57606a">customagent</text>
-<rect x="214" y="189" width="25.2" height="16" rx="2" fill="#4C8DFF"/>
-<text x="245.2" y="200" fill="#24292f">5</text>
+<rect x="214" y="189" width="24.9" height="16" rx="2" fill="#4C8DFF"/>
+<text x="244.9" y="200" fill="#24292f">5</text>
 </svg>
