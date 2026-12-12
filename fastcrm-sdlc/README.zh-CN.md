@@ -520,3 +520,5 @@ Implement CodeArts Req work item #<WORK_ITEM_ID>. Look up its type first. For a 
 ## 参考资料
 
 - [华为云 CodeArts 最佳实践](https://huaweicloud.csdn.net/69d1044a54b52172bc66f031.html)
+- [FastCRM 的 Telegram 任务通知｜`/req-flow` 从需求到上线](./telegram/README.zh-CN.md)
+- [`/req-flow` Skill 物料](./req-flow/SKILL.md)：安装到 CodeArts 的完整 Skill，含 `references/` 下的 CLI 参考、配置说明和 mock 后端说明

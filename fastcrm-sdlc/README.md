@@ -520,3 +520,5 @@ Open FastCRM through the entry point configured in section 4. The screenshots sh
 ## References
 
 - [Huawei Cloud CodeArts best practice](https://huaweicloud.csdn.net/69d1044a54b52172bc66f031.html)
+- [FastCRM Telegram task notifications | `/req-flow` from requirement to release](./telegram/README.zh-CN.md) (zh-CN)
+- [`/req-flow` skill files](./req-flow/SKILL.md): the full skill installed in CodeArts, with the CLI reference, configuration notes and mock backend notes under `references/`
