@@ -2,6 +2,8 @@
 
 本次演示围绕 CodeArts Req 的 Epic **`3755098`** 展开，记录 PM 定义需求、SE 拆解任务、Dev 开发、QA 本地验收，以及人工合入 MR、流水线发布和 CCE 上线后的验证。
 
+本次演练五个角色调用的 Skill 物料见 [`/req-flow` Skill](../req-flow/SKILL.md)，`references/` 下是 CodeArts CLI 参考、配置说明和 mock 后端说明。FastCRM 从零构建到基线上线的过程见 [使用 CodeArts 从零完成 FastCRM 的构建与交付](../README.zh-CN.md)。
+
 FastCRM 将任务通知以英文纯文本发送到一个固定的 Telegram 群。验证覆盖三个场景。
 
 | 场景 | FastCRM 操作 | Telegram 消息 |

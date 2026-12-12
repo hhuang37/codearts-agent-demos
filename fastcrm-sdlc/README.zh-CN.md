@@ -6,7 +6,7 @@
 
 ## 这个 Demo 要展示什么
 
-- **从分段交接到一条工作流**：同一个需求「深浅色主题切换」，过去由五个角色各自操作工具、逐环节交接核对；现在由 CodeArts Agent 串起同一条 `/req-flow`。
+- **从分段交接到一条工作流**：同一个需求「深浅色主题切换」，过去由五个角色各自操作工具、逐环节交接核对；现在由 CodeArts Agent 串起同一条 [`/req-flow`](./req-flow/SKILL.md)。
 - **五个角色沿用同一需求编号**：产品经理、SE、开发、测试、运维在同一个需求编号下工作，交接不再靠口头转述，进度和结果按需求统一追踪。
 - **码道调用工具，人工把关**：写需求、拆任务、写代码、过检查、上线五步由码道调用 CodeArts Req、Repo、TestPlan、Check 和 Pipeline 完成，人只做确认与审核。页面标注的全流程提效目标是 50%+。 [中文版演示文稿](https://huaweiaislides.qwadada.workers.dev/ppts/fastcrm/inspire?lang=zh#slide=1) ｜ [English slides](https://huaweiaislides.qwadada.workers.dev/ppts/fastcrm/inspire?lang=en#slide=1)
 
@@ -15,6 +15,8 @@
 ![FastCRM 交付与运行架构。CodeArts Req 中的 Story 拆为 Task，Task 关联 CodeArts Repo 中的 MR。流水线检查代码、构建镜像并部署到 CCE。浏览器经 ELB 和 EIP 访问，应用经公网 NAT 调用模型 API。](./images/00-fastcrm-architecture.png)
 
 以 FastCRM 为例，先在本地运行应用，把代码导入 CodeArts Repo，手动构建镜像并部署到 CCE。基线验证后，再用 CodeArts Agent 创建「深浅色主题切换」需求、开发并提交合并请求，通过流水线交付更新。
+
+五个角色使用的 `/req-flow` Skill 物料见 [req-flow/SKILL.md](./req-flow/SKILL.md)。用同一条 `/req-flow` 交付「Telegram 任务通知」需求的完整记录，见 [FastCRM 的 Telegram 任务通知｜`/req-flow` 从需求到上线](./telegram/README.zh-CN.md)。
 
 云上资源统一使用**亚太-新加坡（AP-Singapore，`ap-southeast-3`）**。项目、代码仓和工作负载在演示中都叫 `fastcrm-base`，代码仓的默认分支为 `main`。复现时将项目 ID、SSH 地址、镜像组织和公网 IP 换成自己的资源值。
 
@@ -296,6 +298,8 @@ AI Assistant 调用模型时，请求从 FastCRM 的 Pod 经公网 NAT 网关发
 [打开三角色架构图（HTML）](./images/00-fastcrm-req-flow.html)
 
 演练时也可以让三个会话分别读取演示 Skill，再给出各自的角色和本次输入。[三角色 Skill Demo](./fastcrm-req-flow-demo/SKILL.md)
+
+PM、SE、开发、测试、运维五个角色共用的完整工作流是 [`/req-flow` Skill](./req-flow/SKILL.md)，其中 `references/` 下是 CodeArts CLI 参考、配置说明和 mock 后端说明。
 
 ### 6.1 产品经理创建 Epic、Feature 和 Story
 

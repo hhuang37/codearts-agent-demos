@@ -6,7 +6,7 @@
 
 ## What This Demo Shows
 
-- **From hand-offs to one workflow:** the same requirement, a light/dark theme toggle, used to pass through five roles that each drove their own tool and checked every hand-off. Now CodeArts Agent runs it through a single `/req-flow`.
+- **From hand-offs to one workflow:** the same requirement, a light/dark theme toggle, used to pass through five roles that each drove their own tool and checked every hand-off. Now CodeArts Agent runs it through a single [`/req-flow`](./req-flow/SKILL.md).
 - **Five roles on one requirement ID:** the product manager, SE, developer, tester, and ops engineer all work under the same requirement ID, so hand-offs no longer rely on verbal briefs and progress is traced by requirement.
 - **CodeArts drives the tools, people review:** writing the demand, splitting tasks, coding, passing checks, and releasing are carried out by CodeArts through Req, Repo, TestPlan, Check, and Pipeline; people confirm and review. The slide states an end-to-end efficiency target of 50%+. [English slides](https://huaweiaislides.qwadada.workers.dev/ppts/fastcrm/inspire?lang=en#slide=1) ｜ [中文版演示文稿](https://huaweiaislides.qwadada.workers.dev/ppts/fastcrm/inspire?lang=zh#slide=1)
 
@@ -15,6 +15,8 @@
 ![FastCRM delivery and runtime architecture. A CodeArts Req Story is broken down into a Task linked to a merge request in CodeArts Repo. CodeArts Pipeline checks the code, builds the image, and deploys to CCE. The browser connects through ELB and an EIP, and FastCRM calls the model API through a public NAT gateway.](./images/00-fastcrm-architecture-en.png)
 
 Using FastCRM as the example, first run the application locally, import the code into CodeArts Repo, and build the image and deploy it to CCE manually. Once the baseline is verified, use CodeArts Agent to create the "light and dark theme toggle" requirement, implement it, and open a merge request, then deliver the update through the pipeline.
+
+The `/req-flow` skill files used by all five roles are in [req-flow/SKILL.md](./req-flow/SKILL.md). For the full record of delivering the "Telegram task notifications" requirement through the same `/req-flow`, see [FastCRM Telegram task notifications | `/req-flow` from requirement to release](./telegram/README.zh-CN.md) (zh-CN).
 
 All cloud resources in the demo are in **AP-Singapore (`ap-southeast-3`)**. The project, repository, and workload are each named `fastcrm-base`, and the repository's default branch is `main`. When reproducing the demo, replace the project ID, SSH URL, image organization, and public IP address with your own resource values.
 
@@ -296,6 +298,8 @@ The following figure expands the **CodeArts Agent IDE** area of the overall arch
 [Open the three-role architecture diagram (HTML)](./images/00-fastcrm-req-flow-en.html)
 
 To rehearse the flow, you can also have each of the three sessions load the demo skill and then give it its own role and input for this run. [Three-role skill demo](./fastcrm-req-flow-demo/SKILL.md)
+
+The complete workflow shared by the PM, SE, developer, tester, and ops engineer is the [`/req-flow` skill](./req-flow/SKILL.md). Its `references/` folder holds the CodeArts CLI reference, configuration notes, and mock backend notes.
 
 ### 6.1 Product manager creates the Epic, Feature, and Story
 
