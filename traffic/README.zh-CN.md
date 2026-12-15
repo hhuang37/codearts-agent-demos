@@ -25,9 +25,9 @@ GITHUB_TOKEN=$(gh auth token) python .github/scripts/collect_traffic.py
 | 浏览访客（近 14 天） | 40 | 按 IP/设备 24 小时去重 |
 | 克隆（近 14 天） | 253 | 只统计完整 `git clone`；fetch/pull、Download ZIP 不算 |
 | 独立克隆者（近 14 天） | 124 | 克隆人数，24 小时去重 |
-| 视频下载（累计） | 127 | release 附件发布以来的累计下载次数，无 14 天限制 |
+| 视频下载（累计） | 130 | release 附件发布以来的累计下载次数，无 14 天限制 |
 
-数据截至 **2026-12-14**（GitHub 流量数据本身滞后 1~2 天）。每日明细与图表见 [report.zh-CN.md](report.zh-CN.md)。
+数据截至 **2026-12-15**（GitHub 流量数据本身滞后 1~2 天）。每日明细与图表见 [report.zh-CN.md](report.zh-CN.md)。
 <!-- STATS:END -->
 
 📊 **完整表格报告**（每日明细、文件夹热度、release 下载量）：[中文](report.zh-CN.md) ｜ [English](report.md)

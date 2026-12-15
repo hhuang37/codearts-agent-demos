@@ -25,9 +25,9 @@ GITHUB_TOKEN=$(gh auth token) python .github/scripts/collect_traffic.py
 | View uniques (last 14 days) | 40 | deduplicated by IP/device over 24 h |
 | Clones (last 14 days) | 253 | full `git clone` only; fetch/pull and Download ZIP excluded |
 | Unique cloners (last 14 days) | 124 | cloner count, 24 h dedup |
-| Video downloads (all-time) | 127 | cumulative release-asset downloads since publishing |
+| Video downloads (all-time) | 130 | cumulative release-asset downloads since publishing |
 
-As of **2026-12-14** (GitHub's own traffic data lags 1–2 days). Daily breakdown & charts: [report.md](report.md).
+As of **2026-12-15** (GitHub's own traffic data lags 1–2 days). Daily breakdown & charts: [report.md](report.md).
 <!-- STATS:END -->
 
 📊 **Full report with tables** (daily detail, folder visits, release downloads): [English](report.md) ｜ [简体中文](report.zh-CN.md)
