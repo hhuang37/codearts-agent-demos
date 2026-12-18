@@ -2,13 +2,13 @@
 
 > 语言：**中文** ｜ [English](report.md)
 
-由 `.github/scripts/collect_traffic.py` 于 2026-12-17 自动生成——请勿手改。原始数据：[history.json](history.json)。
+由 `.github/scripts/collect_traffic.py` 于 2026-12-18 自动生成——请勿手改。原始数据：[history.json](history.json)。
 
 ## 近 14 天汇总
 
 | 浏览 | 浏览访客 | 克隆 | 独立克隆者 | 视频下载 |
 | ---: | ---: | ---: | ---: | ---: |
-| 279 | 39 | 236 | 116 | 130 |
+| 268 | 34 | 205 | 104 | 133 |
 
 ![每日浏览与克隆](chart.svg)
 
@@ -16,6 +16,7 @@
 
 | 日期（UTC） | 浏览 | 浏览访客 | 克隆 | 独立克隆者 | 视频下载* |
 | ---: | ---: | ---: | ---: | ---: | --- |
+| 2026-12-16 | 11 | 2 | 5 | 4 | 130 |
 | 2026-12-15 | 25 | 6 | 3 | 3 | 130 |
 | 2026-12-14 | 20 | 6 | 13 | 8 | 127 |
 | 2026-12-13 | 20 | 2 | 27 | 17 | 124 |
@@ -75,42 +76,40 @@
 | 2026-10-20 | 6 | 3 | 14 | 10 | 40 |
 | 2026-10-19 | 0 | 0 | 15 | 10 | 40 |
 | 2026-10-18 | 0 | 0 | 16 | 10 | 40 |
-| 2026-10-17 | 3 | 2 | 25 | 16 | 40 |
 
 \* 视频下载为当日快照的累计值；– 表示当日无快照。
 
 ## 热门文件夹与页面
 
-由 GitHub Top10 页面快照（2026-12-17，近 14 天聚合）归并而来，文件夹合计为下限。
+由 GitHub Top10 页面快照（2026-12-18，近 14 天聚合）归并而来，文件夹合计为下限。
 
 ![各文件夹浏览量](folders.svg)
 
 | 文件夹 | 浏览 | 访客 |
 | --- | ---: | ---: |
-| （仓库根目录） | 96 | 45 |
-| fastcrm-sdlc | 92 | 17 |
+| fastcrm-sdlc | 92 | 20 |
+| （仓库根目录） | 89 | 39 |
 | codebase | 9 | 6 |
 | agentteam | 5 | 4 |
-| customagent | 5 | 1 |
 
 ### 热门页面 Top10
 
 | 路径 | 浏览 | 访客 |
 | --- | ---: | ---: |
-| `/` | 63 | 27 |
-| `/blob/main/fastcrm-sdlc/README.zh-CN.md` | 40 | 6 |
-| `/blob/main/fastcrm-sdlc/README.md` | 29 | 5 |
-| `/tree/main` | 24 | 11 |
+| `/` | 58 | 23 |
+| `/blob/main/fastcrm-sdlc/README.zh-CN.md` | 38 | 7 |
+| `/blob/main/fastcrm-sdlc/README.md` | 27 | 5 |
+| `/tree/main` | 23 | 11 |
 | `/blob/main/fastcrm-sdlc/telegram/README.zh-CN.md` | 15 | 3 |
-| `/blob/main/README.zh-CN.md` | 9 | 7 |
 | `/blob/main/codebase/codebase_readme.md` | 9 | 6 |
+| `/blob/main/README.zh-CN.md` | 8 | 5 |
 | `/tree/main/fastcrm-sdlc` | 8 | 3 |
 | `/blob/main/agentteam/agentteam_readme.md` | 5 | 4 |
-| `/blob/main/customagent/docs/deep-research-custom-agent-demo.zh-CN.md` | 5 | 1 |
+| `/tree/main/fastcrm-sdlc/fastcrm-req-flow-demo` | 4 | 2 |
 
 ## Release 下载量
 
-截至 2026-12-17 各资产的累计下载次数。
+截至 2026-12-18 各资产的累计下载次数。
 
 ![各 release 资产下载量](downloads.svg)
 
@@ -121,9 +120,9 @@
 | v0.4.0 | `customagent-demo.mp4` | 20 |
 | v0.7.0 | `frontend-demo.mp4` | 15 |
 | v0.2.0 | `sdd_demo.mp4` | 14 |
-| v0.6.0 | `huaweiskill_demo.mp4` | 10 |
+| v0.6.0 | `huaweiskill_demo.mp4` | 11 |
 | v0.5.0 | `cli_serve_demo.mp4` | 8 |
-| v0.8.0 | `fastcrm-sdlc-demo.mp4` | 5 |
+| v0.8.0 | `fastcrm-sdlc-demo.mp4` | 7 |
 
-**Total: 130**
+**Total: 133**
 
