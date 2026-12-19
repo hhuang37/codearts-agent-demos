@@ -11,6 +11,21 @@
 - **Different retrieval paths:** With the index off, an explore SubAgent reads project files; with it on, the run can use CodeSemanticSearch for semantic retrieval.
 - **The observed time difference:** In this walkthrough, the indexed run took 1 min 41 s, compared with 10 min 46 s without the index—about 1/6.4 as long.
 
+## Benefits of Codebase Indexing (Graph + Vector)
+
+In a large repository like Apache Kafka, turning the index off forces the Agent to rely on an `explore SubAgent` that searches and reads files one by one. That slows down exploration and makes it easier to miss cross-file call relationships.
+
+CodeArts Codebase uses a **Local Graph + Cloud Vector dual index** to pre-index both code structure and semantics, turning file-by-file scanning into direct context lookup:
+
+![Codebase Indexing: Graph + Vector Dual Index](images/codebase-graph-vector-en.png)
+
+1. **AST-based parsing keeps code intact:** The indexer parses syntax via the Abstract Syntax Tree (AST)—identifying modules, imports, classes, functions, and calls—and chunks code without splitting functions or classes mid-body.
+2. **Local Graph captures structural relationships:** A local relation graph maps calls, dependencies, and inheritance (for example, `LoginGuard.check → authenticate → session.verify`), letting the Agent follow call chains directly instead of guessing filenames or keywords.
+3. **Cloud Vector enables semantic matching:** Structure-aware code chunks are vectorized in the cloud so natural-language queries (such as asking where authentication lives) can directly hit relevant snippets via `CodeSemanticSearch`.
+4. **Combined context for the Agent:** At query time, structural call chains from the Graph and semantic chunks from the Vector index are gathered together for the Agent, cutting out file-by-file browsing. In this Kafka 3.9.0 walkthrough, the same question dropped from 10 min 46 s to 1 min 41 s.
+
+> Interactive walkthrough: [Codebase Indexing: Graph + Vector (Slide 21, EN)](https://huaweiaislides.qwadada.workers.dev/ppts/huaweiai/?lang=en#slide=21) ｜ [中文版第 21 页](https://huaweiaislides.qwadada.workers.dev/ppts/huaweiai/?lang=zh#slide=21)
+
 ## 1. Download a suitable project — in this case the open-source Apache Kafka repository
 
 - Pick version 3.9.0. Download link: https://github.com/apache/kafka/releases/tag/3.9.0

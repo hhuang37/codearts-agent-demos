@@ -11,6 +11,21 @@
 - **检索路径不同**：索引关闭时，explore SubAgent 会逐个读取项目文件；索引开启后，运行过程可以使用 CodeSemanticSearch 进行语义检索。
 - **实测耗时差异**：本次演示中，索引开启后耗时 1 分 41 秒，关闭时耗时 10 分 46 秒，约为关闭时的 1/6.4。
 
+## 代码仓索引的优势：为什么 Graph + Vector 双索引更快更准
+
+面对像 Apache Kafka 这样的大型代码仓，如果不开索引，Agent 只能靠 `explore SubAgent` 逐个搜索并翻阅文件，耗时拉长，也容易在庞杂的目录里遗漏关键调用关系。
+
+CodeArts Codebase 采用**本地 Graph + 云端 Vector 双索引**，提前把代码仓建好结构索引和语义索引，把「盲找文件」变成「直接定位上下文」：
+
+![代码仓索引：Graph 与 Vector 双索引原理图](images/codebase-graph-vector-zh.png)
+
+1. **按 AST 语法结构解析，不把代码切碎**：构建索引时先解析代码的抽象语法树（AST），识别模块、导入、类、函数和调用关系，切分代码块时保持函数和类的完整。
+2. **本地 Graph 抓清结构关系**：在本地构建代码关系图谱，记录调用、依赖和继承路径（例如 `LoginGuard.check → authenticate → session.verify`），顺着调用链直接找到关联文件，不必靠关键词猜。
+3. **云端 Vector 匹配自然语言语义**：将结构化切分后的代码块向量化并存入云端索引，提问时可直接按语义命中相关代码片段（例如问「鉴权逻辑在哪里」，直接触发 `CodeSemanticSearch`）。
+4. **双路汇聚给 Agent**：查询时将 Graph 的调用链与 Vector 的语义片段一起送入 Agent，直接提供相关代码上下文，减少逐个翻文件的开销。在本案例的 Kafka 3.9.0 实测中，同一问题的耗时从 10 分 46 秒降到 1 分 41 秒。
+
+> 原理互动演示：[Graph 与 Vector 双索引（中文版第 21 页）](https://huaweiaislides.qwadada.workers.dev/ppts/huaweiai/?lang=zh#slide=21) ｜ [English Slide 21](https://huaweiaislides.qwadada.workers.dev/ppts/huaweiai/?lang=en#slide=21)
+
 ## 1. 下载合适的project，本次案例下载开源的apache kafka开源项目
 
 - 选择kafka 3.9.0版本，下载链接： https://github.com/apache/kafka/releases/tag/3.9.0
