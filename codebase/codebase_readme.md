@@ -24,8 +24,6 @@ CodeArts Codebase uses a **Local Graph + Cloud Vector dual index** to pre-index 
 3. **Cloud Vector enables semantic matching:** Structure-aware code chunks are vectorized in the cloud so natural-language queries (such as asking where authentication lives) can directly hit relevant snippets via `CodeSemanticSearch`.
 4. **Combined context for the Agent:** At query time, structural call chains from the Graph and semantic chunks from the Vector index are gathered together for the Agent, cutting out file-by-file browsing. In this Kafka 3.9.0 walkthrough, the same question dropped from 10 min 46 s to 1 min 41 s.
 
-> Interactive walkthrough: [Codebase Indexing: Graph + Vector (Slide 21, EN)](https://huaweiaislides.qwadada.workers.dev/ppts/huaweiai/?lang=en#slide=21) ｜ [中文版第 21 页](https://huaweiaislides.qwadada.workers.dev/ppts/huaweiai/?lang=zh#slide=21)
-
 ## 1. Download a suitable project — in this case the open-source Apache Kafka repository
 
 - Pick version 3.9.0. Download link: https://github.com/apache/kafka/releases/tag/3.9.0

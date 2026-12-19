@@ -24,8 +24,6 @@ CodeArts Codebase 采用**本地 Graph + 云端 Vector 双索引**，提前把�
 3. **云端 Vector 匹配自然语言语义**：将结构化切分后的代码块向量化并存入云端索引，提问时可直接按语义命中相关代码片段（例如问「鉴权逻辑在哪里」，直接触发 `CodeSemanticSearch`）。
 4. **双路汇聚给 Agent**：查询时将 Graph 的调用链与 Vector 的语义片段一起送入 Agent，直接提供相关代码上下文，减少逐个翻文件的开销。在本案例的 Kafka 3.9.0 实测中，同一问题的耗时从 10 分 46 秒降到 1 分 41 秒。
 
-> 原理互动演示：[Graph 与 Vector 双索引（中文版第 21 页）](https://huaweiaislides.qwadada.workers.dev/ppts/huaweiai/?lang=zh#slide=21) ｜ [English Slide 21](https://huaweiaislides.qwadada.workers.dev/ppts/huaweiai/?lang=en#slide=21)
-
 ## 1. 下载合适的project，本次案例下载开源的apache kafka开源项目
 
 - 选择kafka 3.9.0版本，下载链接： https://github.com/apache/kafka/releases/tag/3.9.0
