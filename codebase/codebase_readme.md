@@ -13,7 +13,7 @@
 
 ## Benefits of Codebase Indexing (Graph + Vector)
 
-In a large repository like Apache Kafka, turning the index off forces the Agent to rely on an `explore SubAgent` that searches and reads files one by one. That slows down exploration and makes it easier to miss cross-file call relationships.
+In a large repository like Apache Kafka, turning the index off forces the Agent into multi-round exploration via keyword search (such as `grep`), directory traversal, and file-by-file reading. That drags out response time and makes it easier to miss cross-file call relationships.
 
 CodeArts Codebase uses a **Local Graph + Cloud Vector dual index** to pre-index both code structure and semantics, turning file-by-file scanning into direct context lookup:
 
