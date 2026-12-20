@@ -2,13 +2,13 @@
 
 > 语言：**中文** ｜ [English](report.md)
 
-由 `.github/scripts/collect_traffic.py` 于 2026-12-19 自动生成——请勿手改。原始数据：[history.json](history.json)。
+由 `.github/scripts/collect_traffic.py` 于 2026-12-20 自动生成——请勿手改。原始数据：[history.json](history.json)。
 
 ## 近 14 天汇总
 
 | 浏览 | 浏览访客 | 克隆 | 独立克隆者 | 视频下载 |
 | ---: | ---: | ---: | ---: | ---: |
-| 229 | 28 | 203 | 100 | 133 |
+| 213 | 27 | 180 | 92 | 133 |
 
 ![每日浏览与克隆](chart.svg)
 
@@ -16,6 +16,7 @@
 
 | 日期（UTC） | 浏览 | 浏览访客 | 克隆 | 独立克隆者 | 视频下载* |
 | ---: | ---: | ---: | ---: | ---: | --- |
+| 2026-12-18 | 2 | 2 | 5 | 4 | 133 |
 | 2026-12-17 | 7 | 4 | 4 | 3 | 130 |
 | 2026-12-16 | 11 | 2 | 5 | 4 | 130 |
 | 2026-12-15 | 25 | 6 | 3 | 3 | 130 |
@@ -75,20 +76,19 @@
 | 2026-10-22 | 11 | 4 | 12 | 7 | 41 |
 | 2026-10-21 | 0 | 0 | 25 | 14 | 40 |
 | 2026-10-20 | 6 | 3 | 14 | 10 | 40 |
-| 2026-10-19 | 0 | 0 | 15 | 10 | 40 |
 
 \* 视频下载为当日快照的累计值；– 表示当日无快照。
 
 ## 热门文件夹与页面
 
-由 GitHub Top10 页面快照（2026-12-19，近 14 天聚合）归并而来，文件夹合计为下限。
+由 GitHub Top10 页面快照（2026-12-20，近 14 天聚合）归并而来，文件夹合计为下限。
 
 ![各文件夹浏览量](folders.svg)
 
 | 文件夹 | 浏览 | 访客 |
 | --- | ---: | ---: |
-| fastcrm-sdlc | 84 | 16 |
-| （仓库根目录） | 75 | 32 |
+| fastcrm-sdlc | 75 | 16 |
+| （仓库根目录） | 70 | 31 |
 | codebase | 8 | 5 |
 | agentteam | 4 | 3 |
 
@@ -96,20 +96,20 @@
 
 | 路径 | 浏览 | 访客 |
 | --- | ---: | ---: |
-| `/` | 53 | 20 |
-| `/blob/main/fastcrm-sdlc/README.zh-CN.md` | 33 | 5 |
-| `/blob/main/fastcrm-sdlc/README.md` | 25 | 4 |
-| `/tree/main` | 16 | 7 |
+| `/` | 50 | 19 |
+| `/blob/main/fastcrm-sdlc/README.zh-CN.md` | 28 | 5 |
+| `/blob/main/fastcrm-sdlc/README.md` | 22 | 4 |
 | `/blob/main/fastcrm-sdlc/telegram/README.zh-CN.md` | 15 | 3 |
+| `/tree/main` | 14 | 7 |
 | `/blob/main/codebase/codebase_readme.md` | 8 | 5 |
-| `/tree/main/fastcrm-sdlc` | 7 | 2 |
 | `/blob/main/README.zh-CN.md` | 6 | 5 |
+| `/tree/main/fastcrm-sdlc` | 6 | 2 |
 | `/blob/main/agentteam/agentteam_readme.md` | 4 | 3 |
 | `/tree/main/fastcrm-sdlc/fastcrm-req-flow-demo` | 4 | 2 |
 
 ## Release 下载量
 
-截至 2026-12-19 各资产的累计下载次数。
+截至 2026-12-20 各资产的累计下载次数。
 
 ![各 release 资产下载量](downloads.svg)
 
