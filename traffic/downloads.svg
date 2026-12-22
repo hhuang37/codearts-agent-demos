@@ -2,26 +2,26 @@
 <text x="16" y="20" fill="#24292f" font-size="13" font-weight="600">Release downloads (cumulative)</text>
 <text x="206" y="59" text-anchor="end" fill="#57606a">codebases_demo.mp4 (v0.1.0)</text>
 <rect x="214" y="49" width="498.0" height="16" rx="2" fill="#DD7815"/>
-<text x="718.0" y="60" fill="#24292f">36</text>
+<text x="718.0" y="60" fill="#24292f">37</text>
 <text x="206" y="87" text-anchor="end" fill="#57606a">agentteams-demo.mp4 (v0.3.0)</text>
-<rect x="214" y="77" width="304.3" height="16" rx="2" fill="#DD7815"/>
-<text x="524.3" y="88" fill="#24292f">22</text>
+<rect x="214" y="77" width="296.1" height="16" rx="2" fill="#DD7815"/>
+<text x="516.1" y="88" fill="#24292f">22</text>
 <text x="206" y="115" text-anchor="end" fill="#57606a">customagent-demo.mp4 (v0.4.0)</text>
-<rect x="214" y="105" width="276.7" height="16" rx="2" fill="#DD7815"/>
-<text x="496.7" y="116" fill="#24292f">20</text>
+<rect x="214" y="105" width="269.2" height="16" rx="2" fill="#DD7815"/>
+<text x="489.2" y="116" fill="#24292f">20</text>
 <text x="206" y="143" text-anchor="end" fill="#57606a">frontend-demo.mp4 (v0.7.0)</text>
-<rect x="214" y="133" width="207.5" height="16" rx="2" fill="#DD7815"/>
-<text x="427.5" y="144" fill="#24292f">15</text>
+<rect x="214" y="133" width="201.9" height="16" rx="2" fill="#DD7815"/>
+<text x="421.9" y="144" fill="#24292f">15</text>
 <text x="206" y="171" text-anchor="end" fill="#57606a">sdd_demo.mp4 (v0.2.0)</text>
-<rect x="214" y="161" width="193.7" height="16" rx="2" fill="#DD7815"/>
-<text x="413.7" y="172" fill="#24292f">14</text>
+<rect x="214" y="161" width="188.4" height="16" rx="2" fill="#DD7815"/>
+<text x="408.4" y="172" fill="#24292f">14</text>
 <text x="206" y="199" text-anchor="end" fill="#57606a">huaweiskill_demo.mp4 (v0.6.0)</text>
-<rect x="214" y="189" width="152.2" height="16" rx="2" fill="#DD7815"/>
-<text x="372.2" y="200" fill="#24292f">11</text>
+<rect x="214" y="189" width="148.1" height="16" rx="2" fill="#DD7815"/>
+<text x="368.1" y="200" fill="#24292f">11</text>
 <text x="206" y="227" text-anchor="end" fill="#57606a">cli_serve_demo.mp4 (v0.5.0)</text>
-<rect x="214" y="217" width="110.7" height="16" rx="2" fill="#DD7815"/>
-<text x="330.7" y="228" fill="#24292f">8</text>
+<rect x="214" y="217" width="107.7" height="16" rx="2" fill="#DD7815"/>
+<text x="327.7" y="228" fill="#24292f">8</text>
 <text x="206" y="255" text-anchor="end" fill="#57606a">fastcrm-sdlc-demo.mp4 (v0.8.0)</text>
-<rect x="214" y="245" width="96.8" height="16" rx="2" fill="#DD7815"/>
-<text x="316.8" y="256" fill="#24292f">7</text>
+<rect x="214" y="245" width="94.2" height="16" rx="2" fill="#DD7815"/>
+<text x="314.2" y="256" fill="#24292f">7</text>
 </svg>

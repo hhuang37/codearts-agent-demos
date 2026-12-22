@@ -2,13 +2,13 @@
 
 > 语言：**中文** ｜ [English](report.md)
 
-由 `.github/scripts/collect_traffic.py` 于 2026-12-21 自动生成——请勿手改。原始数据：[history.json](history.json)。
+由 `.github/scripts/collect_traffic.py` 于 2026-12-22 自动生成——请勿手改。原始数据：[history.json](history.json)。
 
 ## 近 14 天汇总
 
 | 浏览 | 浏览访客 | 克隆 | 独立克隆者 | 视频下载 |
 | ---: | ---: | ---: | ---: | ---: |
-| 245 | 31 | 172 | 87 | 133 |
+| 249 | 32 | 188 | 84 | 134 |
 
 ![每日浏览与克隆](chart.svg)
 
@@ -16,6 +16,7 @@
 
 | 日期（UTC） | 浏览 | 浏览访客 | 克隆 | 独立克隆者 | 视频下载* |
 | ---: | ---: | ---: | ---: | ---: | --- |
+| 2026-12-20 | 4 | 3 | 43 | 14 | 133 |
 | 2026-12-19 | 34 | 6 | 19 | 11 | 133 |
 | 2026-12-18 | 2 | 2 | 5 | 4 | 133 |
 | 2026-12-17 | 7 | 4 | 4 | 3 | 130 |
@@ -75,19 +76,18 @@
 | 2026-10-24 | 3 | 1 | 7 | 6 | 50 |
 | 2026-10-23 | 4 | 3 | 3 | 2 | 45 |
 | 2026-10-22 | 11 | 4 | 12 | 7 | 41 |
-| 2026-10-21 | 0 | 0 | 25 | 14 | 40 |
 
 \* 视频下载为当日快照的累计值；– 表示当日无快照。
 
 ## 热门文件夹与页面
 
-由 GitHub Top10 页面快照（2026-12-21，近 14 天聚合）归并而来，文件夹合计为下限。
+由 GitHub Top10 页面快照（2026-12-22，近 14 天聚合）归并而来，文件夹合计为下限。
 
 ![各文件夹浏览量](folders.svg)
 
 | 文件夹 | 浏览 | 访客 |
 | --- | ---: | ---: |
-| （仓库根目录） | 78 | 32 |
+| （仓库根目录） | 80 | 33 |
 | fastcrm-sdlc | 71 | 14 |
 | codebase | 21 | 9 |
 | minor_language_test | 7 | 5 |
@@ -99,23 +99,23 @@
 | `/` | 53 | 19 |
 | `/blob/main/fastcrm-sdlc/README.zh-CN.md` | 28 | 5 |
 | `/blob/main/fastcrm-sdlc/README.md` | 22 | 4 |
-| `/tree/main` | 19 | 8 |
+| `/tree/main` | 20 | 8 |
 | `/blob/main/codebase/codebase_readme.md` | 16 | 7 |
 | `/blob/main/fastcrm-sdlc/telegram/README.zh-CN.md` | 15 | 3 |
+| `/blob/main/README.zh-CN.md` | 7 | 6 |
 | `/blob/main/minor_language_test/minor_language_test.zh-CN.md` | 7 | 5 |
-| `/blob/main/README.zh-CN.md` | 6 | 5 |
 | `/tree/main/fastcrm-sdlc` | 6 | 2 |
 | `/blob/main/codebase/codebase_readme.zh-CN.md` | 5 | 2 |
 
 ## Release 下载量
 
-截至 2026-12-21 各资产的累计下载次数。
+截至 2026-12-22 各资产的累计下载次数。
 
 ![各 release 资产下载量](downloads.svg)
 
 | Tag | 资产 | 下载次数 |
 | --- | --- | ---: |
-| v0.1.0 | `codebases_demo.mp4` | 36 |
+| v0.1.0 | `codebases_demo.mp4` | 37 |
 | v0.3.0 | `agentteams-demo.mp4` | 22 |
 | v0.4.0 | `customagent-demo.mp4` | 20 |
 | v0.7.0 | `frontend-demo.mp4` | 15 |
@@ -124,5 +124,5 @@
 | v0.5.0 | `cli_serve_demo.mp4` | 8 |
 | v0.8.0 | `fastcrm-sdlc-demo.mp4` | 7 |
 
-**Total: 133**
+**Total: 134**
 
