@@ -2,13 +2,13 @@
 
 > 语言：**中文** ｜ [English](report.md)
 
-由 `.github/scripts/collect_traffic.py` 于 2026-12-23 自动生成——请勿手改。原始数据：[history.json](history.json)。
+由 `.github/scripts/collect_traffic.py` 于 2026-12-24 自动生成——请勿手改。原始数据：[history.json](history.json)。
 
 ## 近 14 天汇总
 
 | 浏览 | 浏览访客 | 克隆 | 独立克隆者 | 视频下载 |
 | ---: | ---: | ---: | ---: | ---: |
-| 225 | 36 | 195 | 87 | 134 |
+| 206 | 35 | 197 | 88 | 135 |
 
 ![每日浏览与克隆](chart.svg)
 
@@ -16,6 +16,7 @@
 
 | 日期（UTC） | 浏览 | 浏览访客 | 克隆 | 独立克隆者 | 视频下载* |
 | ---: | ---: | ---: | ---: | ---: | --- |
+| 2026-12-22 | 5 | 3 | 6 | 5 | 134 |
 | 2026-12-21 | 19 | 9 | 10 | 7 | 133 |
 | 2026-12-20 | 4 | 3 | 43 | 14 | 133 |
 | 2026-12-19 | 34 | 6 | 19 | 11 | 133 |
@@ -75,42 +76,41 @@
 | 2026-10-26 | 5 | 3 | 33 | 20 | 50 |
 | 2026-10-25 | 5 | 4 | 21 | 13 | 50 |
 | 2026-10-24 | 3 | 1 | 7 | 6 | 50 |
-| 2026-10-23 | 4 | 3 | 3 | 2 | 45 |
 
 \* 视频下载为当日快照的累计值；– 表示当日无快照。
 
 ## 热门文件夹与页面
 
-由 GitHub Top10 页面快照（2026-12-23，近 14 天聚合）归并而来，文件夹合计为下限。
+由 GitHub Top10 页面快照（2026-12-24，近 14 天聚合）归并而来，文件夹合计为下限。
 
 ![各文件夹浏览量](folders.svg)
 
 | 文件夹 | 浏览 | 访客 |
 | --- | ---: | ---: |
-| （仓库根目录） | 78 | 34 |
-| fastcrm-sdlc | 55 | 13 |
+| （仓库根目录） | 70 | 32 |
+| fastcrm-sdlc | 42 | 10 |
 | codebase | 18 | 8 |
-| minor_language_test | 8 | 6 |
+| minor_language_test | 10 | 7 |
 | sdd | 6 | 2 |
 
 ### 热门页面 Top10
 
 | 路径 | 浏览 | 访客 |
 | --- | ---: | ---: |
-| `/` | 56 | 22 |
-| `/blob/main/fastcrm-sdlc/README.zh-CN.md` | 23 | 6 |
-| `/blob/main/fastcrm-sdlc/README.md` | 17 | 4 |
+| `/` | 48 | 20 |
 | `/tree/main` | 15 | 6 |
-| `/blob/main/fastcrm-sdlc/telegram/README.zh-CN.md` | 15 | 3 |
+| `/blob/main/fastcrm-sdlc/README.zh-CN.md` | 15 | 5 |
+| `/blob/main/fastcrm-sdlc/telegram/README.zh-CN.md` | 14 | 2 |
 | `/blob/main/codebase/codebase_readme.md` | 13 | 6 |
-| `/blob/main/minor_language_test/minor_language_test.zh-CN.md` | 8 | 6 |
+| `/blob/main/fastcrm-sdlc/README.md` | 13 | 3 |
+| `/blob/main/minor_language_test/minor_language_test.zh-CN.md` | 10 | 7 |
 | `/blob/main/README.zh-CN.md` | 7 | 6 |
 | `/blob/main/sdd/sdd_readme.zh-CN.md` | 6 | 2 |
 | `/blob/main/codebase/codebase_readme.zh-CN.md` | 5 | 2 |
 
 ## Release 下载量
 
-截至 2026-12-23 各资产的累计下载次数。
+截至 2026-12-24 各资产的累计下载次数。
 
 ![各 release 资产下载量](downloads.svg)
 
@@ -122,8 +122,8 @@
 | v0.7.0 | `frontend-demo.mp4` | 15 |
 | v0.2.0 | `sdd_demo.mp4` | 14 |
 | v0.6.0 | `huaweiskill_demo.mp4` | 11 |
+| v0.8.0 | `fastcrm-sdlc-demo.mp4` | 8 |
 | v0.5.0 | `cli_serve_demo.mp4` | 8 |
-| v0.8.0 | `fastcrm-sdlc-demo.mp4` | 7 |
 
-**Total: 134**
+**Total: 135**
 
