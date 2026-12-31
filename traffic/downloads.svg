@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="268" viewBox="0 0 760 268" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="240" viewBox="0 0 760 240" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11">
 <text x="16" y="20" fill="#24292f" font-size="13" font-weight="600">Release downloads (cumulative)</text>
 <text x="206" y="59" text-anchor="end" fill="#57606a">codebases_demo.mp4 (v0.1.0)</text>
 <rect x="214" y="49" width="498.0" height="16" rx="2" fill="#DD7815"/>
@@ -18,10 +18,7 @@
 <text x="206" y="199" text-anchor="end" fill="#57606a">huaweiskill_demo.mp4 (v0.6.0)</text>
 <rect x="214" y="189" width="144.2" height="16" rx="2" fill="#DD7815"/>
 <text x="364.2" y="200" fill="#24292f">11</text>
-<text x="206" y="227" text-anchor="end" fill="#57606a">fastcrm-sdlc-demo.mp4 (v0.8.0)</text>
+<text x="206" y="227" text-anchor="end" fill="#57606a">cli_serve_demo.mp4 (v0.5.0)</text>
 <rect x="214" y="217" width="104.8" height="16" rx="2" fill="#DD7815"/>
 <text x="324.8" y="228" fill="#24292f">8</text>
-<text x="206" y="255" text-anchor="end" fill="#57606a">cli_serve_demo.mp4 (v0.5.0)</text>
-<rect x="214" y="245" width="104.8" height="16" rx="2" fill="#DD7815"/>
-<text x="324.8" y="256" fill="#24292f">8</text>
 </svg>

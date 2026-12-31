@@ -2,13 +2,13 @@
 
 > 语言：**中文** ｜ [English](report.md)
 
-由 `.github/scripts/collect_traffic.py` 于 2026-12-30 自动生成——请勿手改。原始数据：[history.json](history.json)。
+由 `.github/scripts/collect_traffic.py` 于 2026-12-31 自动生成——请勿手改。原始数据：[history.json](history.json)。
 
 ## 近 14 天汇总
 
 | 浏览 | 浏览访客 | 克隆 | 独立克隆者 | 视频下载 |
 | ---: | ---: | ---: | ---: | ---: |
-| 137 | 31 | 164 | 67 | 140 |
+| 121 | 28 | 181 | 71 | 132 |
 
 ![每日浏览与克隆](chart.svg)
 
@@ -16,6 +16,7 @@
 
 | 日期（UTC） | 浏览 | 浏览访客 | 克隆 | 独立克隆者 | 视频下载* |
 | ---: | ---: | ---: | ---: | ---: | --- |
+| 2026-12-29 | 9 | 2 | 20 | 12 | 140 |
 | 2026-12-28 | 13 | 3 | 5 | 4 | 135 |
 | 2026-12-27 | 7 | 1 | 18 | 10 | 135 |
 | 2026-12-26 | 0 | 0 | 8 | 5 | 135 |
@@ -75,21 +76,20 @@
 | 2026-11-02 | 22 | 9 | 20 | 15 | 68 |
 | 2026-11-01 | 47 | 13 | 12 | 6 | 61 |
 | 2026-10-31 | 8 | 7 | 5 | 4 | 61 |
-| 2026-10-30 | 33 | 6 | 7 | 5 | 54 |
 
 \* 视频下载为当日快照的累计值；– 表示当日无快照。
 
 ## 热门文件夹与页面
 
-由 GitHub Top10 页面快照（2026-12-30，近 14 天聚合）归并而来，文件夹合计为下限。
+由 GitHub Top10 页面快照（2026-12-31，近 14 天聚合）归并而来，文件夹合计为下限。
 
 ![各文件夹浏览量](folders.svg)
 
 | 文件夹 | 浏览 | 访客 |
 | --- | ---: | ---: |
-| （仓库根目录） | 59 | 31 |
-| codebase | 18 | 8 |
+| （仓库根目录） | 56 | 27 |
 | minor_language_test | 14 | 10 |
+| codebase | 14 | 5 |
 | fastcrm-sdlc | 6 | 5 |
 | sdd | 6 | 2 |
 | scripts | 4 | 2 |
@@ -98,11 +98,11 @@
 
 | 路径 | 浏览 | 访客 |
 | --- | ---: | ---: |
-| `/` | 29 | 16 |
-| `/tree/main` | 17 | 7 |
+| `/` | 32 | 15 |
 | `/blob/main/README.zh-CN.md` | 13 | 8 |
-| `/blob/main/codebase/codebase_readme.md` | 12 | 5 |
+| `/tree/main` | 11 | 4 |
 | `/blob/main/minor_language_test/minor_language_test.zh-CN.md` | 10 | 7 |
+| `/blob/main/codebase/codebase_readme.md` | 8 | 2 |
 | `/blob/main/fastcrm-sdlc/README.zh-CN.md` | 6 | 5 |
 | `/blob/main/codebase/codebase_readme.zh-CN.md` | 6 | 3 |
 | `/blob/main/sdd/sdd_readme.zh-CN.md` | 6 | 2 |
@@ -111,7 +111,7 @@
 
 ## Release 下载量
 
-截至 2026-12-30 各资产的累计下载次数。
+截至 2026-12-31 各资产的累计下载次数。
 
 ![各 release 资产下载量](downloads.svg)
 
@@ -123,8 +123,8 @@
 | v0.7.0 | `frontend-demo.mp4` | 16 |
 | v0.2.0 | `sdd_demo.mp4` | 15 |
 | v0.6.0 | `huaweiskill_demo.mp4` | 11 |
-| v0.8.0 | `fastcrm-sdlc-demo.mp4` | 8 |
 | v0.5.0 | `cli_serve_demo.mp4` | 8 |
+| v0.8.0 | `fastcrm-sdlc-demo.mp4` | 0 |
 
-**Total: 140**
+**Total: 132**
 
