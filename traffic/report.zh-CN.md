@@ -2,13 +2,13 @@
 
 > 语言：**中文** ｜ [English](report.md)
 
-由 `.github/scripts/collect_traffic.py` 于 2027-01-01 自动生成——请勿手改。原始数据：[history.json](history.json)。
+由 `.github/scripts/collect_traffic.py` 于 2027-01-02 自动生成——请勿手改。原始数据：[history.json](history.json)。
 
 ## 近 14 天汇总
 
 | 浏览 | 浏览访客 | 克隆 | 独立克隆者 | 视频下载 |
 | ---: | ---: | ---: | ---: | ---: |
-| 123 | 32 | 202 | 81 | 132 |
+| 122 | 31 | 217 | 88 | 132 |
 
 ![每日浏览与克隆](chart.svg)
 
@@ -16,6 +16,7 @@
 
 | 日期（UTC） | 浏览 | 浏览访客 | 克隆 | 独立克隆者 | 视频下载* |
 | ---: | ---: | ---: | ---: | ---: | --- |
+| 2026-12-31 | 6 | 5 | 19 | 12 | 132 |
 | 2026-12-30 | 13 | 6 | 26 | 16 | 140 |
 | 2026-12-29 | 9 | 2 | 20 | 12 | 140 |
 | 2026-12-28 | 13 | 3 | 5 | 4 | 135 |
@@ -75,43 +76,42 @@
 | 2026-11-04 | 1 | 1 | 5 | 4 | 68 |
 | 2026-11-03 | 8 | 4 | 15 | 8 | 68 |
 | 2026-11-02 | 22 | 9 | 20 | 15 | 68 |
-| 2026-11-01 | 47 | 13 | 12 | 6 | 61 |
 
 \* 视频下载为当日快照的累计值；– 表示当日无快照。
 
 ## 热门文件夹与页面
 
-由 GitHub Top10 页面快照（2027-01-01，近 14 天聚合）归并而来，文件夹合计为下限。
+由 GitHub Top10 页面快照（2027-01-02，近 14 天聚合）归并而来，文件夹合计为下限。
 
 ![各文件夹浏览量](folders.svg)
 
 | 文件夹 | 浏览 | 访客 |
 | --- | ---: | ---: |
-| （仓库根目录） | 60 | 29 |
+| （仓库根目录） | 62 | 29 |
 | minor_language_test | 14 | 10 |
 | codebase | 14 | 5 |
 | fastcrm-sdlc | 5 | 4 |
 | sdd | 5 | 2 |
-| scripts | 4 | 2 |
+| scripts | 3 | 1 |
 
 ### 热门页面 Top10
 
 | 路径 | 浏览 | 访客 |
 | --- | ---: | ---: |
-| `/` | 36 | 17 |
-| `/blob/main/README.zh-CN.md` | 13 | 8 |
-| `/tree/main` | 11 | 4 |
+| `/` | 37 | 17 |
+| `/blob/main/README.zh-CN.md` | 13 | 7 |
+| `/tree/main` | 12 | 5 |
 | `/blob/main/minor_language_test/minor_language_test.zh-CN.md` | 10 | 7 |
 | `/blob/main/codebase/codebase_readme.md` | 8 | 2 |
 | `/blob/main/codebase/codebase_readme.zh-CN.md` | 6 | 3 |
 | `/blob/main/fastcrm-sdlc/README.zh-CN.md` | 5 | 4 |
 | `/blob/main/sdd/sdd_readme.zh-CN.md` | 5 | 2 |
 | `/blob/main/minor_language_test/minor_language_test.md` | 4 | 3 |
-| `/tree/main/scripts` | 4 | 2 |
+| `/tree/main/scripts` | 3 | 1 |
 
 ## Release 下载量
 
-截至 2027-01-01 各资产的累计下载次数。
+截至 2027-01-02 各资产的累计下载次数。
 
 ![各 release 资产下载量](downloads.svg)
 
